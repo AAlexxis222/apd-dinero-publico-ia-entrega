@@ -1,0 +1,54 @@
+cod_provincia;provincia;provincia_ine;ccaa;nuts2
+01;Araba/Álava;Araba/Álava;País Vasco;ES21
+02;Albacete;Albacete;Castilla-La Mancha;ES42
+03;Alicante;Alicante/Alacant;Comunitat Valenciana;ES52
+04;Almería;Almería;Andalucía;ES61
+05;Ávila;Ávila;Castilla y León;ES41
+06;Badajoz;Badajoz;Extremadura;ES43
+07;Illes Balears;Balears, Illes;Illes Balears;ES53
+08;Barcelona;Barcelona;Cataluña;ES51
+09;Burgos;Burgos;Castilla y León;ES41
+10;Cáceres;Cáceres;Extremadura;ES43
+11;Cádiz;Cádiz;Andalucía;ES61
+12;Castellón;Castellón/Castelló;Comunitat Valenciana;ES52
+13;Ciudad Real;Ciudad Real;Castilla-La Mancha;ES42
+14;Córdoba;Córdoba;Andalucía;ES61
+15;A Coruña;Coruña, A;Galicia;ES11
+16;Cuenca;Cuenca;Castilla-La Mancha;ES42
+17;Girona;Girona;Cataluña;ES51
+18;Granada;Granada;Andalucía;ES61
+19;Guadalajara;Guadalajara;Castilla-La Mancha;ES42
+20;Gipuzkoa;Gipuzkoa;País Vasco;ES21
+21;Huelva;Huelva;Andalucía;ES61
+22;Huesca;Huesca;Aragón;ES24
+23;Jaén;Jaén;Andalucía;ES61
+24;León;León;Castilla y León;ES41
+25;Lleida;Lleida;Cataluña;ES51
+26;La Rioja;Rioja, La;La Rioja;ES23
+27;Lugo;Lugo;Galicia;ES11
+28;Madrid;Madrid;Comunidad de Madrid;ES30
+29;Málaga;Málaga;Andalucía;ES61
+30;Murcia;Murcia;Región de Murcia;ES62
+31;Navarra;Navarra;Comunidad Foral de Navarra;ES22
+32;Ourense;Ourense;Galicia;ES11
+33;Asturias;Asturias;Principado de Asturias;ES12
+34;Palencia;Palencia;Castilla y León;ES41
+35;Las Palmas;Palmas, Las;Canarias;ES70
+36;Pontevedra;Pontevedra;Galicia;ES11
+37;Salamanca;Salamanca;Castilla y León;ES41
+38;Santa Cruz de Tenerife;Santa Cruz de Tenerife;Canarias;ES70
+39;Cantabria;Cantabria;Cantabria;ES13
+40;Segovia;Segovia;Castilla y León;ES41
+41;Sevilla;Sevilla;Andalucía;ES61
+42;Soria;Soria;Castilla y León;ES41
+43;Tarragona;Tarragona;Cataluña;ES51
+44;Teruel;Teruel;Aragón;ES24
+45;Toledo;Toledo;Castilla-La Mancha;ES42
+46;Valencia;Valencia/València;Comunitat Valenciana;ES52
+47;Valladolid;Valladolid;Castilla y León;ES41
+48;Bizkaia;Bizkaia;País Vasco;ES21
+49;Zamora;Zamora;Castilla y León;ES41
+50;Zaragoza;Zaragoza;Aragón;ES24
+51;Ceuta;Ceuta;Ceuta;ES63
+52;Melilla;Melilla;Melilla;ES64
+99;Desconocida;;Desconocida;
