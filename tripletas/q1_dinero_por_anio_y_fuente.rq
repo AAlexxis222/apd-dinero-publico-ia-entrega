@@ -1,0 +1,14 @@
+# Pregunta 1: dinero público para IA por año (fecha de concesión o de inicio del proyecto) y fuente.
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?anio ?fuente (COUNT(?ayuda) AS ?ayudas) (SUM(?euros) AS ?total_euros)
+WHERE {
+  ?ayuda a schema:MonetaryGrant ;
+         schema:amount [ schema:value ?euros ; schema:validFrom ?fecha ] ;
+         schema:subjectOf/schema:publisher/schema:name ?fuente .
+  BIND (YEAR(?fecha) AS ?anio)
+}
+GROUP BY ?anio ?fuente
+ORDER BY ?anio ?fuente

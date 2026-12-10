@@ -1,0 +1,189 @@
+{
+ "@context": {
+  "@vocab": "https://schema.org/",
+  "owl": "http://www.w3.org/2002/07/owl#",
+  "xsd": "http://www.w3.org/2001/XMLSchema#"
+ },
+ "@graph": [
+  {
+   "@id": "https://example.org/apd/concesion/SB115943105",
+   "@type": "MonetaryGrant",
+   "amount": {
+    "@id": "_:N618078ebe8484135af9562267fce06f1"
+   },
+   "fundedItem": {
+    "@id": "https://example.org/apd/organizacion/Q0368001D"
+   },
+   "funder": {
+    "@id": "https://example.org/apd/organo/a7390687dff1"
+   },
+   "identifier": "SB115943105",
+   "name": "Ayudas a colegios profesionales, asociaciones empresariales y asociaciones profesionales de la Comunitat Valenciana destinadas a la realización de acciones de formación en materia de innovación disruptiva e IA",
+   "subjectOf": {
+    "@id": "https://example.org/apd/dataset/bdns"
+   }
+  },
+  {
+   "@id": "_:N618078ebe8484135af9562267fce06f1",
+   "@type": "MonetaryAmount",
+   "currency": "EUR",
+   "validFrom": {
+    "@type": "xsd:date",
+    "@value": "2024-09-27"
+   },
+   "value": {
+    "@type": "xsd:decimal",
+    "@value": "8476.75"
+   }
+  },
+  {
+   "@id": "https://example.org/apd/organizacion/B97041933",
+   "@type": "Organization",
+   "identifier": "PIC:944640127",
+   "location": {
+    "@id": "https://example.org/apd/provincia/46"
+   },
+   "name": "IVI VALENCIA SL",
+   "subjectOf": {
+    "@id": "https://example.org/apd/dataset/bdns"
+   },
+   "taxID": "B97041933"
+  },
+  {
+   "@id": "https://example.org/apd/provincia/03",
+   "@type": "AdministrativeArea",
+   "containedInPlace": {
+    "@id": "https://example.org/apd/ccaa/ES52"
+   },
+   "geo": {
+    "@id": "_:N1d1f14495f584c8f8707cd9d7a2072cf"
+   },
+   "identifier": "03",
+   "name": "Alicante",
+   "owl:sameAs": {
+    "@id": "http://www.wikidata.org/entity/Q54936"
+   }
+  },
+  {
+   "@id": "_:N1d1f14495f584c8f8707cd9d7a2072cf",
+   "@type": "GeoCoordinates",
+   "latitude": {
+    "@type": "xsd:decimal",
+    "@value": "38.500000"
+   },
+   "longitude": {
+    "@type": "xsd:decimal",
+    "@value": "-0.500000"
+   }
+  },
+  {
+   "@id": "https://example.org/apd/dataset/cordis",
+   "@type": "Dataset",
+   "creditText": "© Unión Europea, CORDIS. Fecha de descarga: 05/10/2026. Reutilización según la Decisión 2011/833/UE.",
+   "dateModified": {
+    "@type": "xsd:date",
+    "@value": "2026-10-05"
+   },
+   "license": {
+    "@id": "http://data.europa.eu/eli/dec/2011/833/oj"
+   },
+   "name": "CORDIS - EU research projects (Horizon 2020 y Horizon Europe): participaciones de IA en la Comunitat Valenciana",
+   "publisher": {
+    "@id": "https://example.org/apd/editor/cordis"
+   },
+   "url": [
+    {
+     "@id": "https://data.europa.eu/data/datasets/cordish2020projects"
+    },
+    {
+     "@id": "https://data.europa.eu/data/datasets/cordis-eu-research-projects-under-horizon-europe-2021-2027"
+    }
+   ]
+  },
+  {
+   "@id": "https://example.org/apd/dataset/bdns",
+   "@type": "Dataset",
+   "creditText": "Origen de los datos: Intervención General de la Administración del Estado. Fecha de extracción: 16/10/2026 a 04/11/2026. Las concesiones a personas físicas se han disociado (descartado). La IGAE no patrocina este trabajo.",
+   "dateModified": {
+    "@type": "xsd:date",
+    "@value": "2026-11-04"
+   },
+   "license": {
+    "@id": "https://www.infosubvenciones.es/bdnstrans/GE/es/avisolegal"
+   },
+   "name": "Base de Datos Nacional de Subvenciones (BDNS): concesiones de IA en la Comunitat Valenciana",
+   "publisher": {
+    "@id": "https://example.org/apd/editor/bdns"
+   },
+   "url": {
+    "@id": "https://www.infosubvenciones.es/bdnstrans/GE/es/index"
+   }
+  },
+  {
+   "@id": "https://example.org/apd/participacion/640979-Q0332001G-participant",
+   "@type": "MonetaryGrant",
+   "amount": {
+    "@id": "_:Nc12f9608ec884666b77ab86e7e86e6a6"
+   },
+   "fundedItem": {
+    "@id": "https://example.org/apd/organizacion/Q0332001G"
+   },
+   "funder": {
+    "@id": "https://example.org/apd/organo/comision-europea"
+   },
+   "identifier": "640979/Q0332001G/participant",
+   "name": "Contribución UE en ShaleXenvironmenT (participant)",
+   "subjectOf": {
+    "@id": "https://example.org/apd/dataset/cordis"
+   }
+  },
+  {
+   "@id": "_:Nc12f9608ec884666b77ab86e7e86e6a6",
+   "@type": "MonetaryAmount",
+   "currency": "EUR",
+   "validFrom": {
+    "@type": "xsd:date",
+    "@value": "2015-09-01"
+   },
+   "value": {
+    "@type": "xsd:decimal",
+    "@value": "280000.00"
+   }
+  },
+  {
+   "@id": "https://example.org/apd/proyecto/640979",
+   "@type": "ResearchProject",
+   "alternateName": "ShaleXenvironmenT",
+   "funding": {
+    "@id": "https://example.org/apd/participacion/640979-Q0332001G-participant"
+   },
+   "identifier": "640979",
+   "keywords": [
+    {
+     "@id": "https://example.org/apd/euroscivoc/25"
+    },
+    {
+     "@id": "https://example.org/apd/euroscivoc/23-47-297"
+    }
+   ],
+   "member": {
+    "@id": "_:N93c4ab37c415407999648d02c09d9c6b"
+   },
+   "name": "Maximizing the EU shale gas potential by minimizing its environmental footprint",
+   "subjectOf": {
+    "@id": "https://example.org/apd/dataset/cordis"
+   },
+   "url": {
+    "@id": "https://cordis.europa.eu/project/id/640979"
+   }
+  },
+  {
+   "@id": "_:N93c4ab37c415407999648d02c09d9c6b",
+   "@type": "OrganizationRole",
+   "member": {
+    "@id": "https://example.org/apd/organizacion/Q0332001G"
+   },
+   "roleName": "participant"
+  }
+ ]
+}

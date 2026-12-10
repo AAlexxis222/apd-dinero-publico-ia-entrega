@@ -1,0 +1,18 @@
+# Pregunta 4: organizaciones con dinero de IA de las dos fuentes (drill-across por la organización conformada).
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+
+SELECT ?nombre (SUM(?nac) AS ?nacional) (SUM(?eur) AS ?europeo) (SUM(?e) AS ?total) (SAMPLE(?wd) AS ?wikidata)
+WHERE {
+  ?ayuda schema:fundedItem ?org ;
+         schema:amount/schema:value ?e ;
+         schema:subjectOf ?fuente .
+  ?org schema:name ?nombre .
+  OPTIONAL { ?org owl:sameAs ?wd }
+  BIND (IF(?fuente = <https://example.org/apd/dataset/bdns>, ?e, 0) AS ?nac)
+  BIND (IF(?fuente = <https://example.org/apd/dataset/cordis>, ?e, 0) AS ?eur)
+  BIND (IF(?fuente = <https://example.org/apd/dataset/bdns>, 1, 0) AS ?es_bdns)
+}
+GROUP BY ?org ?nombre
+HAVING (SUM(?es_bdns) > 0 && SUM(?es_bdns) < COUNT(?ayuda))
+ORDER BY DESC(?total)

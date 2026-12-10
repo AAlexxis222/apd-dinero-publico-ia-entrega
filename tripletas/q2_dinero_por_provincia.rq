@@ -1,0 +1,14 @@
+# Pregunta 2: reparto territorial dentro de la Comunitat Valenciana (provincia del beneficiario).
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+
+SELECT ?provincia ?fuente (COUNT(?ayuda) AS ?ayudas) (SUM(?euros) AS ?total_euros)
+WHERE {
+  ?ayuda a schema:MonetaryGrant ;
+         schema:amount/schema:value ?euros ;
+         schema:subjectOf/schema:publisher/schema:name ?fuente ;
+         schema:fundedItem/schema:location/schema:name ?provincia .
+}
+GROUP BY ?provincia ?fuente
+ORDER BY ?provincia ?fuente

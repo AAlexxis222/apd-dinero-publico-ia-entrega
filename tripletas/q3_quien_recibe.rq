@@ -1,0 +1,14 @@
+# Pregunta 3: quién recibe el dinero de IA, por clase de schema.org del beneficiario.
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+
+SELECT (STRAFTER(STR(?tipo), "https://schema.org/") AS ?clase) (COUNT(DISTINCT ?org) AS ?organizaciones) (SUM(?euros) AS ?total_euros)
+WHERE {
+  ?ayuda a schema:MonetaryGrant ;
+         schema:amount/schema:value ?euros ;
+         schema:fundedItem ?org .
+  ?org a ?tipo .
+}
+GROUP BY ?tipo
+ORDER BY DESC(?total_euros)

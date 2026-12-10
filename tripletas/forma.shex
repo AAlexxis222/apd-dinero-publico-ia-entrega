@@ -1,0 +1,132 @@
+# Hand-written ShEx shape for tripletas/dinero_publico_ia_cv.ttl (Apartado 5).
+# Written by hand from the expected model (docs/apartado5_tripletas.md), as a contract of what
+# the data must have; a shape mined with sheXer describes what the data already has.
+# Every shape is CLOSED: a node with a predicate the shape does not declare fails (e.g. a typo).
+PREFIX :       <https://example.org/apd/shape/>
+PREFIX schema: <https://schema.org/>
+PREFIX owl:    <http://www.w3.org/2002/07/owl#>
+PREFIX rdf:    <http://www.w3.org/1999/02/22-rdf-syntax-ns#>
+PREFIX xsd:    <http://www.w3.org/2001/XMLSchema#>
+PREFIX wd:     <http://www.wikidata.org/entity/>
+
+# One BDNS grant (grain of hecho_concesion)
+:Concesion CLOSED {
+  rdf:type [schema:MonetaryGrant] ;
+  schema:identifier xsd:string /^[A-Z]{2}[0-9]+$/ ;
+  schema:name xsd:string ;
+  schema:amount @:Importe ;
+  schema:funder @:OrganoPublico ;
+  schema:fundedItem @:Organizacion ;
+  schema:subjectOf @:Dataset
+}
+
+# One CORDIS participation (grain of hecho_participacion: organisation x project x role)
+:Participacion CLOSED {
+  rdf:type [schema:MonetaryGrant] ;
+  schema:identifier xsd:string ;
+  schema:name xsd:string ;
+  schema:amount @:Importe ;
+  schema:funder @:OrganoPublico ;
+  schema:fundedItem @:Organizacion ;
+  schema:subjectOf @:Dataset
+}
+
+:Importe CLOSED {
+  rdf:type [schema:MonetaryAmount] ;
+  schema:value xsd:decimal MININCLUSIVE 0 ;
+  schema:currency ["EUR"] ;
+  schema:validFrom xsd:date
+}
+
+# Beneficiary: legal person only. The taxID pattern is a Spanish CIF (first letter of a legal
+# person); a DNI/NIE of a natural person does not match it, so the shape fails on one.
+:Organizacion CLOSED {
+  rdf:type [schema:Organization schema:CollegeOrUniversity schema:EducationalOrganization schema:GovernmentOrganization] ;
+  schema:name xsd:string ;
+  ( schema:taxID xsd:string /^[ABCDEFGHJNPQRSUVW][0-9]{7}[0-9A-J]$/ ;
+    schema:identifier xsd:string /^PIC:[0-9]{9}$/ ?
+  | schema:identifier xsd:string /^PIC:[0-9]{9}$/ ) ;
+  schema:location @:Provincia ;
+  owl:sameAs [wd:~] ? ;
+  schema:subjectOf @:Dataset {1,2}
+}
+
+# Granting body (BDNS nivel3 -> nivel2) or the European Commission
+:OrganoPublico CLOSED {
+  rdf:type [schema:GovernmentOrganization] ;
+  schema:name xsd:string ;
+  schema:keywords ["ESTADO" "AUTONOMICA" "LOCAL" "OTROS"] ? ;
+  schema:parentOrganization @:OrganoPublico ? ;
+  owl:sameAs [wd:~] ?
+}
+
+:Proyecto CLOSED {
+  rdf:type [schema:ResearchProject] ;
+  schema:identifier xsd:string /^[0-9]+$/ ;
+  schema:name xsd:string ;
+  schema:alternateName xsd:string ;
+  schema:url IRI ;
+  schema:keywords @:Termino {1,2} ;
+  schema:funding @:Participacion + ;
+  schema:member @:Rol + ;
+  owl:sameAs [wd:~] ? ;
+  schema:subjectOf @:Dataset
+}
+
+:Rol CLOSED {
+  rdf:type [schema:OrganizationRole] ;
+  schema:roleName ["coordinator" "participant" "partner" "thirdParty" "associatedPartner"] ;
+  schema:member @:Organizacion
+}
+
+:Termino CLOSED {
+  rdf:type [schema:DefinedTerm] ;
+  schema:name xsd:string ;
+  schema:termCode xsd:string /^(\/[0-9]+)+$/ ;
+  schema:inDefinedTermSet @:Vocabulario ;
+  owl:sameAs [wd:~] ?
+}
+
+:Vocabulario CLOSED {
+  rdf:type [schema:DefinedTermSet] ;
+  schema:name xsd:string ;
+  schema:url IRI
+}
+
+:Provincia CLOSED {
+  rdf:type [schema:AdministrativeArea] ;
+  schema:identifier xsd:string /^[0-9]{2}$/ ;
+  schema:name xsd:string ;
+  schema:containedInPlace @:Comunidad ;
+  owl:sameAs [wd:~] ;
+  schema:geo @:Coordenadas ?
+}
+
+:Comunidad CLOSED {
+  rdf:type [schema:AdministrativeArea] ;
+  schema:identifier xsd:string /^ES[0-9A-Z]{2}$/ ;
+  schema:name xsd:string ;
+  owl:sameAs [wd:~]
+}
+
+:Coordenadas CLOSED {
+  rdf:type [schema:GeoCoordinates] ;
+  schema:latitude xsd:decimal MININCLUSIVE -90 MAXINCLUSIVE 90 ;
+  schema:longitude xsd:decimal MININCLUSIVE -180 MAXINCLUSIVE 180
+}
+
+# Source dataset: licence and attribution (BDNS legal notice) travel with the data
+:Dataset CLOSED {
+  rdf:type [schema:Dataset] ;
+  schema:name xsd:string ;
+  schema:url IRI + ;
+  schema:license IRI ;
+  schema:creditText xsd:string ;
+  schema:dateModified xsd:date ;
+  schema:publisher @:Editor
+}
+
+:Editor CLOSED {
+  rdf:type [schema:GovernmentOrganization] ;
+  schema:name xsd:string
+}
