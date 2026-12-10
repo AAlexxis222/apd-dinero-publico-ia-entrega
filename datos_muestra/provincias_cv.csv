@@ -1,0 +1,4 @@
+id_territorio;cod_provincia;provincia;ccaa;nuts2;pais;poblacion;anio_poblacion;latitud;longitud;wikidata_qid
+3;03;Alicante;Comunitat Valenciana;ES52;España;1881762;2021;38.500000;-0.500000;Q54936
+12;12;Castellón;Comunitat Valenciana;ES52;España;587064;2021;40.166667;-0.166667;Q54942
+46;46;Valencia;Comunitat Valenciana;ES52;España;2589312;2021;39.477222;-0.376667;Q54939
