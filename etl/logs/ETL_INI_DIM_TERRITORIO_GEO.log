@@ -1,0 +1,17 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe
+
+C:\Pentaho\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe" --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.jar=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;/bin"  -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" -jar launcher\launcher.jar -lib ..\libswt\win64  -main org.pentaho.di.pan.Pan -initialDir "C:\Pentaho\data-integration"\ "-file:C:\Users\Alexis Angulo Polan\Desktop\Personal\INGENIERIA EN IA\Tercero de Carrera\1er Cuatri\Adquisicion y Preparacion de Datos\PROYECTO\etl\ETL_INI_DIM_TERRITORIO_GEO.ktr" -level:Basic 
+2026/11/26 16:55:20 - Pan - Logging is at level : Basic
+2026/11/26 16:55:20 - Pan - Start of run.
+2026/11/26 16:55:20 - ETL_INI_DIM_TERRITORIO_GEO - Iniciado despacho de la transformaci?n [ETL_INI_DIM_TERRITORIO_GEO]
+2026/11/26 16:55:21 - Cache Wikidata provincias.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/cache/wikidata_provincias.csv'
+2026/11/26 16:55:21 - Cache Wikidata provincias.0 - Procesamiento finalizado (I=53, O=0, R=0, W=52, U=0, E=0)
+2026/11/26 16:55:21 - Actualizar dim_territorio.0 - Procesamiento finalizado (I=52, O=0, R=52, W=52, U=52, E=0)
+2026/11/26 16:55:21 - Pan - Finished!
+2026/11/26 16:55:21 - Pan - Start=2026/11/26 16:55:20.841, Stop=2026/11/26 16:55:21.579
+2026/11/26 16:55:21 - Pan - Processing ended after 0 seconds.
+2026/11/26 16:55:21 - ETL_INI_DIM_TERRITORIO_GEO -  
+2026/11/26 16:55:21 - ETL_INI_DIM_TERRITORIO_GEO - Los procesos Cache Wikidata provincias.0 han finalizado correctamente, se han procesado 52 l?neas. ( - l?neas)
+2026/11/26 16:55:21 - ETL_INI_DIM_TERRITORIO_GEO - Los procesos Actualizar dim_territorio.0 han finalizado correctamente, se han procesado 52 l?neas. ( - l?neas)

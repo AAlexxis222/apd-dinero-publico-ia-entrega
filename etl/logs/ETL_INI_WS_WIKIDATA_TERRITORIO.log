@@ -1,0 +1,37 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe
+
+C:\Pentaho\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe" --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.jar=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;/bin"  -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" -jar launcher\launcher.jar -lib ..\libswt\win64  -main org.pentaho.di.pan.Pan -initialDir "C:\Pentaho\data-integration"\ "-file:C:\Users\Alexis Angulo Polan\Desktop\Personal\INGENIERIA EN IA\Tercero de Carrera\1er Cuatri\Adquisicion y Preparacion de Datos\PROYECTO\etl\ETL_INI_WS_WIKIDATA_TERRITORIO.ktr" -level:Basic 
+2026/11/26 16:54:51 - Pan - Logging is at level : Basic
+2026/11/26 16:54:51 - Pan - Start of run.
+2026/11/26 16:54:51 - ETL_INI_WS_WIKIDATA_TERRITORIO - Iniciado despacho de la transformaci?n [ETL_INI_WS_WIKIDATA_TERRITORIO]
+2026/11/26 16:54:52 - URL servicio Wikidata.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/11/26 16:54:56 - SPARQL Wikidata provincias.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/11/26 16:54:56 - HTTP 200.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/11/26 16:54:56 - Leer JSON.0 - Procesamiento finalizado (I=52, O=0, R=1, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Separar coordenadas (splitting).0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - QID desde la URI (splitting).0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Solo filas bien formadas.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Ordenar por provincia.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Un item por provincia (redundancia).0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Campos y tipos.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Cache Wikidata provincias.0 - Procesamiento finalizado (I=0, O=53, R=52, W=52, U=0, E=0)
+2026/11/26 16:54:56 - Pan - Finished!
+2026/11/26 16:54:56 - Pan - Start=2026/11/26 16:54:51.933, Stop=2026/11/26 16:54:56.496
+2026/11/26 16:54:56 - Pan - Processing ended after 4 seconds.
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO -  
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos URL servicio Wikidata.0 han finalizado correctamente, se han procesado 1 l?neas. ( 0 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos SPARQL Wikidata provincias.0 han finalizado correctamente, se han procesado 1 l?neas. ( 0 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos HTTP 200.0 han finalizado correctamente, se han procesado 1 l?neas. ( 0 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Leer JSON.0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Abortar si el servicio falla.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Separar coordenadas (splitting).0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos QID desde la URI (splitting).0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Solo filas bien formadas.0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Ordenar por provincia.0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Filas mal formadas.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Un item por provincia (redundancia).0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Duplicados Wikidata.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Campos y tipos.0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)
+2026/11/26 16:54:56 - ETL_INI_WS_WIKIDATA_TERRITORIO - Los procesos Cache Wikidata provincias.0 han finalizado correctamente, se han procesado 52 l?neas. ( 13 l?neas)

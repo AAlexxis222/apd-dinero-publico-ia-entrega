@@ -1,0 +1,468 @@
+2026/12/09 16:52:04 - Kitchen - Logging is at level : Basic
+2026/12/09 16:52:04 - Kitchen - Start of run.
+2026/12/09 16:52:07 - JOB_INI_CARGA_COMPLETA - Start of job execution
+2026/12/09 16:52:07 - JOB_INI_CARGA_COMPLETA - Starting entry [Crear almacen (02_almacen.sql)]
+2026/12/09 16:52:08 - JOB_INI_CARGA_COMPLETA - Starting entry [Recargar staging?]
+2026/12/09 16:52:08 - JOB_INI_CARGA_COMPLETA - Starting entry [Servicio web INE (poblacion)]
+2026/12/09 16:52:08 - Servicio web INE (poblacion) - Using run configuration [Pentaho local]
+2026/12/09 16:52:08 - ETL_INI_WS_INE_POBLACION - Iniciado despacho de la transformaci?n [ETL_INI_WS_INE_POBLACION]
+2026/12/09 16:52:08 - URL servicio INE.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/09 16:52:09 - REST INE padron 2852.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/12/09 16:52:09 - HTTP 200.0 - Procesamiento finalizado (I=0, O=0, R=1, W=0, U=0, E=0)
+2026/12/09 16:52:09 - JOB_INI_CARGA_COMPLETA - Starting entry [Servicio web Wikidata (coordenadas)]
+2026/12/09 16:52:09 - Servicio web Wikidata (coordenadas) - Using run configuration [Pentaho local]
+2026/12/09 16:52:09 - ETL_INI_WS_WIKIDATA_TERRITORIO - Iniciado despacho de la transformaci?n [ETL_INI_WS_WIKIDATA_TERRITORIO]
+2026/12/09 16:52:09 - URL servicio Wikidata.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/12/09 16:52:12 - SPARQL Wikidata provincias.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/12/09 16:52:12 - HTTP 200.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/12/09 16:52:12 - Leer JSON.0 - Procesamiento finalizado (I=52, O=0, R=1, W=52, U=0, E=0)
+2026/12/09 16:52:12 - Separar coordenadas (splitting).0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - QID desde la URI (splitting).0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - Solo filas bien formadas.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - Ordenar por provincia.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - Un item por provincia (redundancia).0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - Campos y tipos.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - Cache Wikidata provincias.0 - Procesamiento finalizado (I=0, O=53, R=52, W=52, U=0, E=0)
+2026/12/09 16:52:12 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension fecha]
+2026/12/09 16:52:12 - Dimension fecha - Using run configuration [Pentaho local]
+2026/12/09 16:52:12 - ETL_INI_DIM_FECHA - Iniciado despacho de la transformaci?n [ETL_INI_DIM_FECHA]
+2026/12/09 16:52:12 - dim_fecha.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 16:52:12 - Generar dias.0 - Procesamiento finalizado (I=0, O=0, R=0, W=5113, U=0, E=0)
+2026/12/09 16:52:12 - Contador de dias.0 - Procesamiento finalizado (I=0, O=0, R=5113, W=5113, U=0, E=0)
+2026/12/09 16:52:12 - Calcular partes de la fecha.0 - Procesamiento finalizado (I=0, O=0, R=5113, W=5113, U=0, E=0)
+2026/12/09 16:52:13 - Semestre y fin de semana.0 - Procesamiento finalizado (I=0, O=0, R=5113, W=5113, U=0, E=0)
+2026/12/09 16:52:13 - Nombre del mes.0 - Procesamiento finalizado (I=0, O=0, R=5113, W=5113, U=0, E=0)
+2026/12/09 16:52:13 - dim_fecha.0 - Procesamiento finalizado (I=0, O=5113, R=5113, W=5113, U=0, E=0)
+2026/12/09 16:52:13 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension territorio]
+2026/12/09 16:52:13 - Dimension territorio - Using run configuration [Pentaho local]
+2026/12/09 16:52:13 - ETL_INI_DIM_TERRITORIO - Iniciado despacho de la transformaci?n [ETL_INI_DIM_TERRITORIO]
+2026/12/09 16:52:13 - dim_territorio.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 16:52:13 - Cache poblacion INE.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/cache/ine_poblacion_provincias.csv'
+2026/12/09 16:52:13 - Provincias INE (referencia).0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/ref/ref_provincias.csv'
+2026/12/09 16:52:13 - Provincias INE (referencia).0 - Procesamiento finalizado (I=54, O=0, R=0, W=53, U=0, E=0)
+2026/12/09 16:52:13 - Cache poblacion INE.0 - Procesamiento finalizado (I=53, O=0, R=0, W=52, U=0, E=0)
+2026/12/09 16:52:14 - Enriquecer con poblacion.0 - Procesamiento finalizado (I=0, O=0, R=105, W=53, U=0, E=0)
+2026/12/09 16:52:14 - Pais.0 - Procesamiento finalizado (I=0, O=0, R=53, W=53, U=0, E=0)
+2026/12/09 16:52:14 - dim_territorio.0 - Procesamiento finalizado (I=0, O=53, R=53, W=53, U=0, E=0)
+2026/12/09 16:52:14 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension territorio: latitud y longitud]
+2026/12/09 16:52:14 - Dimension territorio: latitud y longitud - Using run configuration [Pentaho local]
+2026/12/09 16:52:14 - ETL_INI_DIM_TERRITORIO_GEO - Iniciado despacho de la transformaci?n [ETL_INI_DIM_TERRITORIO_GEO]
+2026/12/09 16:52:14 - Cache Wikidata provincias.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/cache/wikidata_provincias.csv'
+2026/12/09 16:52:14 - Cache Wikidata provincias.0 - Procesamiento finalizado (I=53, O=0, R=0, W=52, U=0, E=0)
+2026/12/09 16:52:14 - Actualizar dim_territorio.0 - Procesamiento finalizado (I=52, O=0, R=52, W=52, U=52, E=0)
+2026/12/09 16:52:14 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension organo]
+2026/12/09 16:52:14 - Dimension organo - Using run configuration [Pentaho local]
+2026/12/09 16:52:14 - ETL_INI_DIM_ORGANO - Iniciado despacho de la transformaci?n [ETL_INI_DIM_ORGANO]
+2026/12/09 16:52:14 - dim_organo.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 16:53:22 - Organos en staging.0 - Finished reading query, closing connection
+2026/12/09 16:53:22 - Organos en staging.0 - Procesamiento finalizado (I=2576, O=0, R=0, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - nivel3 vacio = nivel2 (valores que faltan).0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - Quitar espacios.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - Ordenar.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - Quitar duplicados.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - One-hot de nivel1.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - dim_organo.0 - Procesamiento finalizado (I=0, O=2576, R=2576, W=2576, U=0, E=0)
+2026/12/09 16:53:22 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension instrumento]
+2026/12/09 16:53:22 - Dimension instrumento - Using run configuration [Pentaho local]
+2026/12/09 16:53:22 - ETL_INI_DIM_INSTRUMENTO - Iniciado despacho de la transformaci?n [ETL_INI_DIM_INSTRUMENTO]
+2026/12/09 16:53:22 - dim_instrumento.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 16:54:36 - Instrumentos en staging.0 - Finished reading query, closing connection
+2026/12/09 16:54:36 - Instrumentos en staging.0 - Procesamiento finalizado (I=6, O=0, R=0, W=6, U=0, E=0)
+2026/12/09 16:54:36 - Quitar espacios.0 - Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2026/12/09 16:54:36 - Ordenar.0 - Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2026/12/09 16:54:36 - Quitar duplicados.0 - Procesamiento finalizado (I=0, O=0, R=6, W=6, U=0, E=0)
+2026/12/09 16:54:36 - dim_instrumento.0 - Procesamiento finalizado (I=0, O=6, R=6, W=6, U=0, E=0)
+2026/12/09 16:54:36 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension convocatoria]
+2026/12/09 16:54:36 - Dimension convocatoria - Using run configuration [Pentaho local]
+2026/12/09 16:54:36 - ETL_INI_DIM_CONVOCATORIA - Iniciado despacho de la transformaci?n [ETL_INI_DIM_CONVOCATORIA]
+2026/12/09 16:54:36 - dim_convocatoria.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 16:56:00 - Convocatorias en staging.0 - Finished reading query, closing connection
+2026/12/09 16:56:00 - Convocatorias en staging.0 - Procesamiento finalizado (I=215882, O=0, R=0, W=215882, U=0, E=0)
+2026/12/09 16:56:00 - Limpiar espacios del titulo.0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 16:56:00 - Etiqueta IA (regex).0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 16:56:00 - Etiqueta digitalizacion (regex).0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 16:56:01 - Booleano a 0/1.0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 16:56:01 - dim_convocatoria.0 - Procesamiento finalizado (I=0, O=215882, R=215882, W=215882, U=0, E=0)
+2026/12/09 16:56:01 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension proyecto]
+2026/12/09 16:56:01 - Dimension proyecto - Using run configuration [Pentaho local]
+2026/12/09 16:56:01 - ETL_INI_DIM_PROYECTO - Iniciado despacho de la transformaci?n [ETL_INI_DIM_PROYECTO]
+2026/12/09 16:56:01 - dim_proyecto.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 16:56:01 - CORDIS H2020 project.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_h2020/project.csv'
+2026/12/09 16:56:01 - CORDIS Horizon Europe project.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_horizon/project.csv'
+2026/12/09 16:56:01 - CORDIS H2020 euroSciVoc.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_h2020/euroSciVoc.csv'
+2026/12/09 16:56:01 - CORDIS Horizon Europe euroSciVoc.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_horizon/euroSciVoc.csv'
+2026/12/09 16:56:02 - CORDIS Horizon Europe project.0 - Procesamiento finalizado (I=23955, O=0, R=0, W=23954, U=0, E=0)
+2026/12/09 16:56:02 - CORDIS Horizon Europe euroSciVoc.0 - Procesamiento finalizado (I=53197, O=0, R=0, W=53196, U=0, E=0)
+2026/12/09 16:56:03 - CORDIS H2020 euroSciVoc.0 - Procesamiento finalizado (I=111634, O=0, R=0, W=111633, U=0, E=0)
+2026/12/09 16:56:03 - Area de primer nivel y marca IA.0 - Procesamiento finalizado (I=0, O=0, R=164829, W=164829, U=0, E=0)
+2026/12/09 16:56:03 - projectID entero.0 - Procesamiento finalizado (I=0, O=0, R=164829, W=164829, U=0, E=0)
+2026/12/09 16:56:03 - Ordenar por proyecto.0 - Procesamiento finalizado (I=0, O=0, R=164829, W=164829, U=0, E=0)
+2026/12/09 16:56:03 - Una fila por proyecto.0 - Procesamiento finalizado (I=0, O=0, R=164829, W=52108, U=0, E=0)
+2026/12/09 16:56:04 - CORDIS H2020 project.0 - Procesamiento finalizado (I=35390, O=0, R=0, W=35389, U=0, E=0)
+2026/12/09 16:56:05 - Fecha inicio vacia = fecha de firma.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/12/09 16:56:06 - Coma decimal a punto.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/12/09 16:56:06 - Tipos.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/12/09 16:56:07 - Anadir area y etiqueta IA.0 - Procesamiento finalizado (I=0, O=0, R=111451, W=59343, U=0, E=0)
+2026/12/09 16:56:08 - dim_proyecto.0 - Procesamiento finalizado (I=0, O=59343, R=59343, W=59343, U=0, E=0)
+2026/12/09 16:56:08 - JOB_INI_CARGA_COMPLETA - Starting entry [Dimension organizacion]
+2026/12/09 16:56:08 - Dimension organizacion - Using run configuration [Pentaho local]
+2026/12/09 16:56:08 - ETL_INI_DIM_ORGANIZACION - Iniciado despacho de la transformaci?n [ETL_INI_DIM_ORGANIZACION]
+2026/12/09 16:56:08 - dim_organizacion.0 - Connected to database [apd_dw] (commit=10000)
+2026/12/09 16:56:08 - CORDIS H2020 organization.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_h2020/organization.csv'
+2026/12/09 16:56:08 - CORDIS Horizon Europe organization.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_horizon/organization.csv'
+2026/12/09 16:56:08 - NUTS3 a provincia (referencia).0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/ref/ref_nuts3_provincia.csv'
+2026/12/09 16:56:08 - NUTS3 a provincia (referencia).0 - Procesamiento finalizado (I=63, O=0, R=0, W=62, U=0, E=0)
+2026/12/09 16:56:08 - Prefijo CIF a provincia (referencia).0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/ref/ref_cif_provincia.csv'
+2026/12/09 16:56:08 - Prefijo CIF a provincia (referencia).0 - Procesamiento finalizado (I=94, O=0, R=0, W=93, U=0, E=0)
+2026/12/09 16:56:10 - CORDIS Horizon Europe organization.0 - Procesamiento finalizado (I=148156, O=0, R=0, W=148155, U=0, E=0)
+2026/12/09 16:56:10 - CORDIS H2020 organization.0 - Procesamiento finalizado (I=179047, O=0, R=0, W=179046, U=0, E=0)
+2026/12/09 16:56:10 - Solo organizaciones de Espana.0 - Procesamiento finalizado (I=0, O=0, R=327201, W=35083, U=0, E=0)
+2026/12/09 16:56:10 - NIF desde vatNumber.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/12/09 16:56:10 - Excluir personas fisicas (NIF personal).0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35060, U=0, E=0)
+2026/12/09 16:56:10 - Clave de organizacion.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 16:56:10 - Separar geolocalizacion (splitting).0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 16:56:10 - Provincia desde NUTS3.0 - Procesamiento finalizado (I=0, O=0, R=35122, W=35060, U=0, E=0)
+2026/12/09 16:56:10 - Ordenar por clave.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 16:56:10 - Una fila por organizacion.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=6021, U=0, E=0)
+2026/12/09 16:59:16 - Beneficiarios BDNS (staging).0 - linenr 500000
+2026/12/09 16:59:17 - Ordenar por NIF y frecuencia.0 - Linenr 500000
+2026/12/09 16:59:18 - Beneficiarios BDNS (staging).0 - linenr 1000000
+2026/12/09 16:59:19 - Ordenar por NIF y frecuencia.0 - Linenr 1000000
+2026/12/09 16:59:19 - Beneficiarios BDNS (staging).0 - Finished reading query, closing connection
+2026/12/09 16:59:19 - Beneficiarios BDNS (staging).0 - Procesamiento finalizado (I=1117672, O=0, R=0, W=1117672, U=0, E=0)
+2026/12/09 16:59:19 - Saltos de linea y espacios.0 - Procesamiento finalizado (I=0, O=0, R=1117672, W=1117672, U=0, E=0)
+2026/12/09 16:59:19 - Separar NIF y nombre (splitting).0 - Procesamiento finalizado (I=0, O=0, R=1117672, W=1117672, U=0, E=0)
+2026/12/09 16:59:19 - Disociar nombre que es un NIF personal.0 - Procesamiento finalizado (I=0, O=0, R=1117672, W=1117672, U=0, E=0)
+2026/12/09 16:59:19 - NIF en mayusculas.0 - Procesamiento finalizado (I=0, O=0, R=1117672, W=1117672, U=0, E=0)
+2026/12/09 16:59:19 - Ordenar por NIF y frecuencia.0 - Opening 2 tmp-files...
+2026/12/09 16:59:19 - Validar digito de control del CIF.0 - Optimization level set to 9.
+2026/12/09 16:59:30 - Un nombre por NIF (redundancia).0 - N?mero l?nea 500000
+2026/12/09 16:59:35 - Fusion BDNS + CORDIS por NIF.0 - N?mero de l?nea 500000
+2026/12/09 16:59:36 - Integrar campos.0 - Linenr 500000
+2026/12/09 16:59:36 - Letra y prefijo del NIF.0 - Linenr 500000
+2026/12/09 16:59:36 - Validar digito de control del CIF.0 - N?mero de l?nea 500000
+2026/12/09 16:59:37 - Provincia desde prefijo CIF.0 - N?mero de l?nea 500000
+2026/12/09 16:59:37 - Elegir provincia.0 - Linenr 500000
+2026/12/09 16:59:39 - Tipos.0 - NumLinea 500000
+2026/12/09 16:59:39 - dim_organizacion.0 - linenr 500000
+2026/12/09 16:59:44 - Un nombre por NIF (redundancia).0 - N?mero l?nea 1000000
+2026/12/09 16:59:47 - Ordenar por NIF y frecuencia.0 - Procesamiento finalizado (I=0, O=0, R=1117672, W=1117672, U=0, E=0)
+2026/12/09 16:59:48 - Un nombre por NIF (redundancia).0 - Procesamiento finalizado (I=0, O=0, R=1117672, W=778315, U=0, E=0)
+2026/12/09 16:59:49 - Fusion BDNS + CORDIS por NIF.0 - Procesamiento finalizado (I=0, O=0, R=784336, W=779972, U=0, E=0)
+2026/12/09 16:59:49 - Integrar campos.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:49 - Letra y prefijo del NIF.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:50 - Validar digito de control del CIF.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:50 - Provincia desde prefijo CIF.0 - Procesamiento finalizado (I=0, O=0, R=780065, W=779972, U=0, E=0)
+2026/12/09 16:59:50 - Elegir provincia.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:51 - Forma juridica desde la letra.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:51 - SME a 0/1.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:51 - Tipos.0 - Procesamiento finalizado (I=0, O=0, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:52 - dim_organizacion.0 - Procesamiento finalizado (I=0, O=779972, R=779972, W=779972, U=0, E=0)
+2026/12/09 16:59:52 - JOB_INI_CARGA_COMPLETA - Starting entry [Hecho concesion (BDNS)]
+2026/12/09 16:59:52 - Hecho concesion (BDNS) - Using run configuration [Pentaho local]
+2026/12/09 16:59:52 - ETL_INI_HECHO_CONCESION - Iniciado despacho de la transformaci?n [ETL_INI_HECHO_CONCESION]
+2026/12/09 16:59:52 - hecho_concesion.0 - Connected to database [apd_dw] (commit=10000)
+2026/12/09 16:59:52 - dim_territorio.0 - Finished reading query, closing connection
+2026/12/09 16:59:52 - dim_instrumento.0 - Finished reading query, closing connection
+2026/12/09 16:59:52 - dim_instrumento.0 - Procesamiento finalizado (I=6, O=0, R=0, W=6, U=0, E=0)
+2026/12/09 16:59:52 - dim_territorio.0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/12/09 16:59:52 - dim_fecha.0 - Finished reading query, closing connection
+2026/12/09 16:59:52 - dim_fecha.0 - Procesamiento finalizado (I=5113, O=0, R=0, W=5113, U=0, E=0)
+2026/12/09 16:59:53 - dim_convocatoria.0 - Finished reading query, closing connection
+2026/12/09 16:59:53 - dim_convocatoria.0 - Procesamiento finalizado (I=215882, O=0, R=0, W=215882, U=0, E=0)
+2026/12/09 17:00:00 - dim_organizacion.0 - linenr 500000
+2026/12/09 17:00:11 - dim_organizacion.0 - Finished reading query, closing connection
+2026/12/09 17:00:11 - dim_organizacion.0 - Procesamiento finalizado (I=779972, O=0, R=0, W=779972, U=0, E=0)
+2026/12/09 17:01:09 - Media y desviacion por convocatoria.0 - Finished reading query, closing connection
+2026/12/09 17:01:09 - Media y desviacion por convocatoria.0 - Procesamiento finalizado (I=215882, O=0, R=0, W=215882, U=0, E=0)
+2026/12/09 17:01:26 - Buscar organizacion.0 - N?mero de l?nea 1000000
+2026/12/09 17:01:38 - Buscar convocatoria.0 - N?mero de l?nea 500000
+2026/12/09 17:01:40 - Estadisticos de la convocatoria.0 - N?mero de l?nea 500000
+2026/12/09 17:01:49 - Concesiones en staging.0 - linenr 500000
+2026/12/09 17:01:51 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 500000
+2026/12/09 17:01:58 - nivel3 vacio = nivel2.0 - Linenr 500000
+2026/12/09 17:01:58 - Fecha de texto a fecha.0 - NumLinea 500000
+2026/12/09 17:01:58 - Buscar fecha.0 - N?mero de l?nea 500000
+2026/12/09 17:02:02 - Buscar territorio.0 - N?mero de l?nea 500000
+2026/12/09 17:02:04 - Buscar organo (en BD, con cache).0 - linenr 500000
+2026/12/09 17:02:05 - Buscar instrumento.0 - N?mero de l?nea 500000
+2026/12/09 17:02:08 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 500000
+2026/12/09 17:02:12 - Validar datos.0 - Linenr 500000
+2026/12/09 17:02:13 - hecho_concesion.0 - linenr 500000
+2026/12/09 17:02:31 - Buscar organizacion.0 - N?mero de l?nea 1500000
+2026/12/09 17:02:45 - Buscar convocatoria.0 - N?mero de l?nea 1000000
+2026/12/09 17:02:51 - Estadisticos de la convocatoria.0 - N?mero de l?nea 1000000
+2026/12/09 17:03:05 - Concesiones en staging.0 - linenr 1000000
+2026/12/09 17:03:06 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 1000000
+2026/12/09 17:03:17 - nivel3 vacio = nivel2.0 - Linenr 1000000
+2026/12/09 17:03:18 - Buscar fecha.0 - N?mero de l?nea 1000000
+2026/12/09 17:03:18 - Fecha de texto a fecha.0 - NumLinea 1000000
+2026/12/09 17:03:22 - Buscar territorio.0 - N?mero de l?nea 1000000
+2026/12/09 17:03:23 - Buscar organo (en BD, con cache).0 - linenr 1000000
+2026/12/09 17:03:24 - Buscar instrumento.0 - N?mero de l?nea 1000000
+2026/12/09 17:03:32 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 1000000
+2026/12/09 17:03:35 - Validar datos.0 - Linenr 1000000
+2026/12/09 17:03:37 - hecho_concesion.0 - linenr 1000000
+2026/12/09 17:04:00 - Buscar organizacion.0 - N?mero de l?nea 2000000
+2026/12/09 17:04:23 - Buscar convocatoria.0 - N?mero de l?nea 1500000
+2026/12/09 17:04:25 - Estadisticos de la convocatoria.0 - N?mero de l?nea 1500000
+2026/12/09 17:04:41 - Concesiones en staging.0 - linenr 1500000
+2026/12/09 17:04:47 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 1500000
+2026/12/09 17:04:52 - nivel3 vacio = nivel2.0 - Linenr 1500000
+2026/12/09 17:04:53 - Buscar fecha.0 - N?mero de l?nea 1500000
+2026/12/09 17:04:53 - Fecha de texto a fecha.0 - NumLinea 1500000
+2026/12/09 17:05:00 - Buscar territorio.0 - N?mero de l?nea 1500000
+2026/12/09 17:05:01 - Buscar organo (en BD, con cache).0 - linenr 1500000
+2026/12/09 17:05:03 - Buscar instrumento.0 - N?mero de l?nea 1500000
+2026/12/09 17:05:09 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 1500000
+2026/12/09 17:05:16 - Validar datos.0 - Linenr 1500000
+2026/12/09 17:05:18 - hecho_concesion.0 - linenr 1500000
+2026/12/09 17:05:43 - Buscar organizacion.0 - N?mero de l?nea 2500000
+2026/12/09 17:06:01 - Buscar convocatoria.0 - N?mero de l?nea 2000000
+2026/12/09 17:06:02 - Estadisticos de la convocatoria.0 - N?mero de l?nea 2000000
+2026/12/09 17:06:17 - Concesiones en staging.0 - linenr 2000000
+2026/12/09 17:06:19 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 2000000
+2026/12/09 17:06:26 - nivel3 vacio = nivel2.0 - Linenr 2000000
+2026/12/09 17:06:31 - Fecha de texto a fecha.0 - NumLinea 2000000
+2026/12/09 17:06:31 - Buscar fecha.0 - N?mero de l?nea 2000000
+2026/12/09 17:06:36 - Buscar territorio.0 - N?mero de l?nea 2000000
+2026/12/09 17:06:38 - Buscar organo (en BD, con cache).0 - linenr 2000000
+2026/12/09 17:06:40 - Buscar instrumento.0 - N?mero de l?nea 2000000
+2026/12/09 17:06:43 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 2000000
+2026/12/09 17:06:47 - Validar datos.0 - Linenr 2000000
+2026/12/09 17:06:48 - hecho_concesion.0 - linenr 2000000
+2026/12/09 17:07:19 - Buscar organizacion.0 - N?mero de l?nea 3000000
+2026/12/09 17:07:42 - Buscar convocatoria.0 - N?mero de l?nea 2500000
+2026/12/09 17:07:44 - Estadisticos de la convocatoria.0 - N?mero de l?nea 2500000
+2026/12/09 17:08:09 - Concesiones en staging.0 - linenr 2500000
+2026/12/09 17:08:11 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 2500000
+2026/12/09 17:08:21 - nivel3 vacio = nivel2.0 - Linenr 2500000
+2026/12/09 17:08:23 - Buscar fecha.0 - N?mero de l?nea 2500000
+2026/12/09 17:08:23 - Fecha de texto a fecha.0 - NumLinea 2500000
+2026/12/09 17:08:32 - Buscar territorio.0 - N?mero de l?nea 2500000
+2026/12/09 17:08:33 - Buscar organo (en BD, con cache).0 - linenr 2500000
+2026/12/09 17:08:35 - Buscar instrumento.0 - N?mero de l?nea 2500000
+2026/12/09 17:08:44 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 2500000
+2026/12/09 17:08:50 - Validar datos.0 - Linenr 2500000
+2026/12/09 17:08:56 - hecho_concesion.0 - linenr 2500000
+2026/12/09 17:09:34 - Buscar organizacion.0 - N?mero de l?nea 3500000
+2026/12/09 17:10:02 - Buscar convocatoria.0 - N?mero de l?nea 3000000
+2026/12/09 17:10:05 - Estadisticos de la convocatoria.0 - N?mero de l?nea 3000000
+2026/12/09 17:10:29 - Concesiones en staging.0 - linenr 3000000
+2026/12/09 17:10:30 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 3000000
+2026/12/09 17:10:42 - nivel3 vacio = nivel2.0 - Linenr 3000000
+2026/12/09 17:10:43 - Fecha de texto a fecha.0 - NumLinea 3000000
+2026/12/09 17:10:43 - Buscar fecha.0 - N?mero de l?nea 3000000
+2026/12/09 17:10:55 - Buscar territorio.0 - N?mero de l?nea 3000000
+2026/12/09 17:10:57 - Buscar organo (en BD, con cache).0 - linenr 3000000
+2026/12/09 17:10:59 - Buscar instrumento.0 - N?mero de l?nea 3000000
+2026/12/09 17:11:05 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 3000000
+2026/12/09 17:11:11 - Validar datos.0 - Linenr 3000000
+2026/12/09 17:11:13 - hecho_concesion.0 - linenr 3000000
+2026/12/09 17:11:41 - Buscar organizacion.0 - N?mero de l?nea 4000000
+2026/12/09 17:12:09 - Buscar convocatoria.0 - N?mero de l?nea 3500000
+2026/12/09 17:12:11 - Estadisticos de la convocatoria.0 - N?mero de l?nea 3500000
+2026/12/09 17:12:34 - Concesiones en staging.0 - linenr 3500000
+2026/12/09 17:12:36 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 3500000
+2026/12/09 17:12:48 - nivel3 vacio = nivel2.0 - Linenr 3500000
+2026/12/09 17:12:50 - Buscar fecha.0 - N?mero de l?nea 3500000
+2026/12/09 17:12:50 - Fecha de texto a fecha.0 - NumLinea 3500000
+2026/12/09 17:12:57 - Buscar territorio.0 - N?mero de l?nea 3500000
+2026/12/09 17:12:59 - Buscar organo (en BD, con cache).0 - linenr 3500000
+2026/12/09 17:13:07 - Buscar instrumento.0 - N?mero de l?nea 3500000
+2026/12/09 17:13:15 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 3500000
+2026/12/09 17:13:21 - Validar datos.0 - Linenr 3500000
+2026/12/09 17:13:23 - hecho_concesion.0 - linenr 3500000
+2026/12/09 17:14:00 - Buscar organizacion.0 - N?mero de l?nea 4500000
+2026/12/09 17:14:29 - Buscar convocatoria.0 - N?mero de l?nea 4000000
+2026/12/09 17:14:31 - Estadisticos de la convocatoria.0 - N?mero de l?nea 4000000
+2026/12/09 17:15:01 - Concesiones en staging.0 - linenr 4000000
+2026/12/09 17:15:07 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 4000000
+2026/12/09 17:15:23 - nivel3 vacio = nivel2.0 - Linenr 4000000
+2026/12/09 17:15:31 - Fecha de texto a fecha.0 - NumLinea 4000000
+2026/12/09 17:15:31 - Buscar fecha.0 - N?mero de l?nea 4000000
+2026/12/09 17:15:41 - Buscar territorio.0 - N?mero de l?nea 4000000
+2026/12/09 17:15:42 - Buscar organo (en BD, con cache).0 - linenr 4000000
+2026/12/09 17:15:45 - Buscar instrumento.0 - N?mero de l?nea 4000000
+2026/12/09 17:15:55 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 4000000
+2026/12/09 17:16:03 - Validar datos.0 - Linenr 4000000
+2026/12/09 17:16:07 - hecho_concesion.0 - linenr 4000000
+2026/12/09 17:16:44 - Buscar organizacion.0 - N?mero de l?nea 5000000
+2026/12/09 17:17:08 - Buscar convocatoria.0 - N?mero de l?nea 4500000
+2026/12/09 17:17:11 - Estadisticos de la convocatoria.0 - N?mero de l?nea 4500000
+2026/12/09 17:17:27 - Concesiones en staging.0 - linenr 4500000
+2026/12/09 17:17:29 - Quitar concesiones duplicadas (redundancia).0 - N?mero de l?nea 4500000
+2026/12/09 17:17:42 - nivel3 vacio = nivel2.0 - Linenr 4500000
+2026/12/09 17:17:45 - Fecha de texto a fecha.0 - NumLinea 4500000
+2026/12/09 17:17:46 - Buscar fecha.0 - N?mero de l?nea 4500000
+2026/12/09 17:17:51 - Buscar territorio.0 - N?mero de l?nea 4500000
+2026/12/09 17:17:54 - Buscar organo (en BD, con cache).0 - linenr 4500000
+2026/12/09 17:17:59 - Buscar instrumento.0 - N?mero de l?nea 4500000
+2026/12/09 17:18:07 - Outlier: z-score > 3 en su convocatoria.0 - Linenr 4500000
+2026/12/09 17:18:17 - Validar datos.0 - Linenr 4500000
+2026/12/09 17:18:25 - hecho_concesion.0 - linenr 4500000
+2026/12/09 17:19:02 - Buscar organizacion.0 - N?mero de l?nea 5500000
+2026/12/09 17:19:26 - Buscar convocatoria.0 - N?mero de l?nea 5000000
+2026/12/09 17:19:33 - Estadisticos de la convocatoria.0 - N?mero de l?nea 5000000
+2026/12/09 17:19:38 - Concesiones en staging.0 - Finished reading query, closing connection
+2026/12/09 17:19:38 - Concesiones en staging.0 - Procesamiento finalizado (I=4939686, O=0, R=0, W=4939686, U=0, E=0)
+2026/12/09 17:19:40 - Quitar concesiones duplicadas (redundancia).0 - Procesamiento finalizado (I=0, O=0, R=4939686, W=4939676, U=0, E=0)
+2026/12/09 17:19:46 - Saltos de linea y espacios.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:19:47 - Separar NIF (splitting).0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:19:49 - Normalizar textos.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:19:51 - nivel3 vacio = nivel2.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:19:52 - Fecha de texto a fecha.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:19:54 - Buscar fecha.0 - Procesamiento finalizado (I=0, O=0, R=4944789, W=4939676, U=0, E=0)
+2026/12/09 17:20:00 - Buscar organizacion.0 - Procesamiento finalizado (I=0, O=0, R=5719648, W=4939676, U=0, E=0)
+2026/12/09 17:20:02 - Buscar territorio.0 - Procesamiento finalizado (I=0, O=0, R=4939729, W=4939676, U=0, E=0)
+2026/12/09 17:20:04 - Buscar organo (en BD, con cache).0 - Procesamiento finalizado (I=2578, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:20:11 - Buscar instrumento.0 - Procesamiento finalizado (I=0, O=0, R=4939682, W=4939676, U=0, E=0)
+2026/12/09 17:20:13 - Buscar convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=5155558, W=4939676, U=0, E=0)
+2026/12/09 17:20:15 - Estadisticos de la convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=5155558, W=4939676, U=0, E=0)
+2026/12/09 17:20:17 - Outlier: z-score > 3 en su convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:20:23 - Tramo de importe (binning).0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:20:25 - Lote de carga.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:20:27 - Validar datos.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:20:36 - hecho_concesion.0 - Procesamiento finalizado (I=0, O=4939676, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:20:36 - JOB_INI_CARGA_COMPLETA - Starting entry [Hecho participacion (CORDIS)]
+2026/12/09 17:20:36 - Hecho participacion (CORDIS) - Using run configuration [Pentaho local]
+2026/12/09 17:20:36 - ETL_INI_HECHO_PARTICIPACION - Iniciado despacho de la transformaci?n [ETL_INI_HECHO_PARTICIPACION]
+2026/12/09 17:20:36 - hecho_participacion.0 - Connected to database [apd_dw] (commit=5000)
+2026/12/09 17:20:36 - CORDIS H2020 organization.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_h2020/organization.csv'
+2026/12/09 17:20:36 - CORDIS Horizon Europe organization.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_horizon/organization.csv'
+2026/12/09 17:20:36 - NUTS3 a provincia (referencia).0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/ref/ref_nuts3_provincia.csv'
+2026/12/09 17:20:36 - NUTS3 a provincia (referencia).0 - Procesamiento finalizado (I=63, O=0, R=0, W=62, U=0, E=0)
+2026/12/09 17:20:36 - dim_territorio.0 - Finished reading query, closing connection
+2026/12/09 17:20:36 - dim_territorio.0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/12/09 17:20:37 - dim_fecha.0 - Finished reading query, closing connection
+2026/12/09 17:20:37 - dim_fecha.0 - Procesamiento finalizado (I=5113, O=0, R=0, W=5113, U=0, E=0)
+2026/12/09 17:20:37 - dim_proyecto.0 - Finished reading query, closing connection
+2026/12/09 17:20:37 - dim_proyecto.0 - Procesamiento finalizado (I=59343, O=0, R=0, W=59343, U=0, E=0)
+2026/12/09 17:20:38 - CORDIS Horizon Europe organization.0 - Procesamiento finalizado (I=148156, O=0, R=0, W=148155, U=0, E=0)
+2026/12/09 17:20:38 - CORDIS H2020 organization.0 - Procesamiento finalizado (I=179047, O=0, R=0, W=179046, U=0, E=0)
+2026/12/09 17:20:38 - Solo organizaciones de Espana.0 - Procesamiento finalizado (I=0, O=0, R=327201, W=35083, U=0, E=0)
+2026/12/09 17:20:38 - NIF desde vatNumber.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/12/09 17:20:38 - Excluir personas fisicas (NIF personal).0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35060, U=0, E=0)
+2026/12/09 17:20:38 - Clave de organizacion.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 17:20:38 - Importes vacios = 0.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 17:20:38 - Coma decimal a punto.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 17:20:38 - Tipos.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35060, U=0, E=0)
+2026/12/09 17:20:43 - dim_organizacion.0 - linenr 500000
+2026/12/09 17:20:54 - dim_organizacion.0 - Finished reading query, closing connection
+2026/12/09 17:20:54 - dim_organizacion.0 - Procesamiento finalizado (I=779972, O=0, R=0, W=779972, U=0, E=0)
+2026/12/09 17:20:55 - Provincia desde NUTS3.0 - Procesamiento finalizado (I=0, O=0, R=35122, W=35060, U=0, E=0)
+2026/12/09 17:20:55 - Buscar proyecto.0 - Procesamiento finalizado (I=0, O=0, R=94403, W=35060, U=0, E=0)
+2026/12/09 17:20:55 - Buscar fecha de inicio.0 - Procesamiento finalizado (I=0, O=0, R=40173, W=35060, U=0, E=0)
+2026/12/09 17:20:55 - Buscar organizacion.0 - Procesamiento finalizado (I=0, O=0, R=815032, W=35060, U=0, E=0)
+2026/12/09 17:20:55 - Buscar territorio.0 - Procesamiento finalizado (I=0, O=0, R=35113, W=35060, U=0, E=0)
+2026/12/09 17:20:55 - Duplicados: sumar por proyecto, organizacion y rol.0 - Procesamiento finalizado (I=0, O=0, R=35060, W=35022, U=0, E=0)
+2026/12/09 17:20:55 - Tramo de contribucion (binning).0 - Procesamiento finalizado (I=0, O=0, R=35022, W=35022, U=0, E=0)
+2026/12/09 17:20:56 - Lote de carga.0 - Procesamiento finalizado (I=0, O=0, R=35022, W=35022, U=0, E=0)
+2026/12/09 17:20:57 - Fecha de extraccion CORDIS.0 - Procesamiento finalizado (I=0, O=0, R=35022, W=35022, U=0, E=0)
+2026/12/09 17:20:57 - Validar datos.0 - Procesamiento finalizado (I=0, O=0, R=35022, W=35022, U=0, E=0)
+2026/12/09 17:20:58 - hecho_participacion.0 - Procesamiento finalizado (I=0, O=35022, R=35022, W=35022, U=0, E=0)
+2026/12/09 17:20:58 - JOB_INI_CARGA_COMPLETA - Starting entry [Outliers: limites IQR]
+2026/12/09 17:20:58 - Outliers: limites IQR - Using run configuration [Pentaho local]
+2026/12/09 17:20:58 - ETL_INI_OUTLIERS_IQR - Iniciado despacho de la transformaci?n [ETL_INI_OUTLIERS_IQR]
+2026/12/09 17:20:58 - aux_iqr_participacion.0 - Connected to database [apd_dw] (commit=1000)
+2026/12/09 17:20:58 - aux_iqr_concesion.0 - Connected to database [apd_dw] (commit=1000)
+2026/12/09 17:20:58 - Contribuciones de participaciones.0 - Finished reading query, closing connection
+2026/12/09 17:20:58 - Contribuciones de participaciones.0 - Procesamiento finalizado (I=29572, O=0, R=0, W=29572, U=0, E=0)
+2026/12/09 17:20:59 - Logaritmo (transformar) (participacion).0 - Procesamiento finalizado (I=0, O=0, R=29572, W=29572, U=0, E=0)
+2026/12/09 17:20:59 - Cuartiles por esquema de financiacion.0 - Procesamiento finalizado (I=0, O=0, R=29572, W=78, U=0, E=0)
+2026/12/09 17:20:59 - Rango intercuartilico (participacion).0 - Procesamiento finalizado (I=0, O=0, R=78, W=78, U=0, E=0)
+2026/12/09 17:20:59 - Grupos con 30 filas e IQR mayor que 0 (participacion).0 - Procesamiento finalizado (I=0, O=0, R=78, W=43, U=0, E=0)
+2026/12/09 17:20:59 - Limites Q1-1,5IQR y Q3+1,5IQR (participacion).0 - Procesamiento finalizado (I=0, O=0, R=43, W=43, U=0, E=0)
+2026/12/09 17:20:59 - aux_iqr_participacion.0 - Procesamiento finalizado (I=0, O=43, R=43, W=43, U=0, E=0)
+2026/12/09 17:21:04 - Importes de concesiones.0 - linenr 500000
+2026/12/09 17:21:04 - Logaritmo (transformar) (concesion).0 - Linenr 500000
+2026/12/09 17:21:04 - Cuartiles por convocatoria.0 - N?mero l?nea 500000
+2026/12/09 17:21:07 - Importes de concesiones.0 - linenr 1000000
+2026/12/09 17:21:07 - Logaritmo (transformar) (concesion).0 - Linenr 1000000
+2026/12/09 17:21:07 - Cuartiles por convocatoria.0 - N?mero l?nea 1000000
+2026/12/09 17:21:09 - Importes de concesiones.0 - linenr 1500000
+2026/12/09 17:21:09 - Logaritmo (transformar) (concesion).0 - Linenr 1500000
+2026/12/09 17:21:09 - Cuartiles por convocatoria.0 - N?mero l?nea 1500000
+2026/12/09 17:21:11 - Importes de concesiones.0 - linenr 2000000
+2026/12/09 17:21:11 - Logaritmo (transformar) (concesion).0 - Linenr 2000000
+2026/12/09 17:21:11 - Cuartiles por convocatoria.0 - N?mero l?nea 2000000
+2026/12/09 17:21:13 - Importes de concesiones.0 - linenr 2500000
+2026/12/09 17:21:13 - Logaritmo (transformar) (concesion).0 - Linenr 2500000
+2026/12/09 17:21:13 - Cuartiles por convocatoria.0 - N?mero l?nea 2500000
+2026/12/09 17:21:15 - Importes de concesiones.0 - linenr 3000000
+2026/12/09 17:21:15 - Logaritmo (transformar) (concesion).0 - Linenr 3000000
+2026/12/09 17:21:15 - Cuartiles por convocatoria.0 - N?mero l?nea 3000000
+2026/12/09 17:21:17 - Importes de concesiones.0 - linenr 3500000
+2026/12/09 17:21:17 - Logaritmo (transformar) (concesion).0 - Linenr 3500000
+2026/12/09 17:21:17 - Cuartiles por convocatoria.0 - N?mero l?nea 3500000
+2026/12/09 17:21:19 - Importes de concesiones.0 - linenr 4000000
+2026/12/09 17:21:19 - Logaritmo (transformar) (concesion).0 - Linenr 4000000
+2026/12/09 17:21:19 - Cuartiles por convocatoria.0 - N?mero l?nea 4000000
+2026/12/09 17:21:21 - Importes de concesiones.0 - linenr 4500000
+2026/12/09 17:21:21 - Logaritmo (transformar) (concesion).0 - Linenr 4500000
+2026/12/09 17:21:21 - Cuartiles por convocatoria.0 - N?mero l?nea 4500000
+2026/12/09 17:21:23 - Importes de concesiones.0 - Finished reading query, closing connection
+2026/12/09 17:21:23 - Importes de concesiones.0 - Procesamiento finalizado (I=4939676, O=0, R=0, W=4939676, U=0, E=0)
+2026/12/09 17:21:23 - Logaritmo (transformar) (concesion).0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/12/09 17:21:23 - Cuartiles por convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=215882, U=0, E=0)
+2026/12/09 17:21:23 - Rango intercuartilico (concesion).0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 17:21:23 - Grupos con 30 filas e IQR mayor que 0 (concesion).0 - Procesamiento finalizado (I=0, O=0, R=215882, W=13356, U=0, E=0)
+2026/12/09 17:21:23 - Limites Q1-1,5IQR y Q3+1,5IQR (concesion).0 - Procesamiento finalizado (I=0, O=0, R=13356, W=13356, U=0, E=0)
+2026/12/09 17:21:23 - aux_iqr_concesion.0 - Procesamiento finalizado (I=0, O=13356, R=13356, W=13356, U=0, E=0)
+2026/12/09 17:21:23 - JOB_INI_CARGA_COMPLETA - Starting entry [Outliers: marcar IQR en los hechos (SQL)]
+2026/12/09 17:21:46 - JOB_INI_CARGA_COMPLETA - Starting entry [Validar dimensiones (Data validator)]
+2026/12/09 17:21:46 - Validar dimensiones (Data validator) - Using run configuration [Pentaho local]
+2026/12/09 17:21:46 - ETL_INI_VALIDAR_DIMENSIONES - Iniciado despacho de la transformaci?n [ETL_INI_VALIDAR_DIMENSIONES]
+2026/12/09 17:21:46 - dim_territorio.0 - Finished reading query, closing connection
+2026/12/09 17:21:46 - dim_territorio.0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/12/09 17:21:46 - Provincias (referencia).0 - Finished reading query, closing connection
+2026/12/09 17:21:46 - Provincias (referencia).0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/12/09 17:21:46 - Validar dim_territorio.0 - Procesamiento finalizado (I=0, O=0, R=53, W=53, U=0, E=0)
+2026/12/09 17:21:46 - dim_territorio valida.0 - Procesamiento finalizado (I=0, O=0, R=53, W=53, U=0, E=0)
+2026/12/09 17:21:46 - dim_organo.0 - Finished reading query, closing connection
+2026/12/09 17:21:46 - dim_organo.0 - Procesamiento finalizado (I=2576, O=0, R=0, W=2576, U=0, E=0)
+2026/12/09 17:21:46 - Validar dim_organo.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 17:21:46 - dim_organo valida.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/12/09 17:21:47 - dim_proyecto.0 - Finished reading query, closing connection
+2026/12/09 17:21:47 - dim_proyecto.0 - Procesamiento finalizado (I=59343, O=0, R=0, W=59343, U=0, E=0)
+2026/12/09 17:21:47 - Validar dim_proyecto.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/12/09 17:21:47 - dim_proyecto valida.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/12/09 17:21:47 - dim_convocatoria.0 - Finished reading query, closing connection
+2026/12/09 17:21:47 - dim_convocatoria.0 - Procesamiento finalizado (I=215882, O=0, R=0, W=215882, U=0, E=0)
+2026/12/09 17:21:47 - Validar dim_convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 17:21:47 - dim_convocatoria valida.0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/12/09 17:21:48 - dim_organizacion.0 - linenr 500000
+2026/12/09 17:21:48 - Validar dim_organizacion.0 - Linenr 500000
+2026/12/09 17:21:48 - dim_organizacion valida.0 - N?mero l?nea 500000
+2026/12/09 17:21:48 - dim_organizacion.0 - Finished reading query, closing connection
+2026/12/09 17:21:48 - dim_organizacion.0 - Procesamiento finalizado (I=779972, O=0, R=0, W=779972, U=0, E=0)
+2026/12/09 17:21:48 - Validar dim_organizacion.0 - Procesamiento finalizado (I=0, O=0, R=780025, W=779754, U=0, E=218)
+2026/12/09 17:21:48 - dim_organizacion valida.0 - Procesamiento finalizado (I=0, O=0, R=779754, W=779754, U=0, E=0)
+2026/12/09 17:21:48 - Rechazos dim_organizacion.0 - Procesamiento finalizado (I=0, O=219, R=218, W=218, U=0, E=0)
+2026/12/09 17:21:48 - JOB_INI_CARGA_COMPLETA - Starting entry [Registrar conteos en etl_log]
+2026/12/09 17:21:53 - JOB_INI_CARGA_COMPLETA - Starting entry [Validar: hay hechos cargados]
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Starting entry [Carga correcta]
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Carga correcta] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Validar: hay hechos cargados] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Registrar conteos en etl_log] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Validar dimensiones (Data validator)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Outliers: marcar IQR en los hechos (SQL)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Outliers: limites IQR] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Hecho participacion (CORDIS)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Hecho concesion (BDNS)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension organizacion] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension proyecto] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension convocatoria] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension instrumento] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension organo] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension territorio: latitud y longitud] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension territorio] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Dimension fecha] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Servicio web Wikidata (coordenadas)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Servicio web INE (poblacion)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Recargar staging?] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Finished job entry [Crear almacen (02_almacen.sql)] (result=[true])
+2026/12/09 17:21:56 - JOB_INI_CARGA_COMPLETA - Job execution finished
+2026/12/09 17:21:56 - Kitchen - Finished!
+2026/12/09 17:21:57 - Kitchen - Start=2026/12/09 16:52:07.231, Stop=2026/12/09 17:21:57.001
+2026/12/09 17:21:57 - Kitchen - Processing ended after 29 minutes and 49 seconds (1789 seconds total).

@@ -1,0 +1,70 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe
+
+C:\Pentaho\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe" --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.jar=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;/bin"  -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" -jar launcher\launcher.jar -lib ..\libswt\win64  -main org.pentaho.di.pan.Pan -initialDir "C:\Pentaho\data-integration"\ "-file:C:\Users\Alexis Angulo Polan\Desktop\Personal\INGENIERIA EN IA\Tercero de Carrera\1er Cuatri\Adquisicion y Preparacion de Datos\PROYECTO\etl\ETL_INI_HECHO_PARTICIPACION.ktr" -level:Basic 
+2026/11/26 17:07:11 - Pan - Logging is at level : Basic
+2026/11/26 17:07:11 - Pan - Start of run.
+2026/11/26 17:07:12 - ETL_INI_HECHO_PARTICIPACION - Iniciado despacho de la transformaci?n [ETL_INI_HECHO_PARTICIPACION]
+2026/11/26 17:07:13 - hecho_participacion.0 - Connected to database [apd_dw] (commit=5000)
+2026/11/26 17:07:13 - CORDIS H2020 organization.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_h2020/organization.csv'
+2026/11/26 17:07:13 - NUTS3 a provincia (referencia).0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/ref/ref_nuts3_provincia.csv'
+2026/11/26 17:07:13 - CORDIS Horizon Europe organization.0 - Header row skipped in file 'file:///C:/Users/Alexis%20Angulo%20Polan/Desktop/Personal/INGENIERIA%20EN%20IA/Tercero%20de%20Carrera/1er%20Cuatri/Adquisicion%20y%20Preparacion%20de%20Datos/PROYECTO/etl/../datos/cordis_horizon/organization.csv'
+2026/11/26 17:07:13 - NUTS3 a provincia (referencia).0 - Procesamiento finalizado (I=63, O=0, R=0, W=62, U=0, E=0)
+2026/11/26 17:07:13 - dim_territorio.0 - Finished reading query, closing connection
+2026/11/26 17:07:13 - dim_territorio.0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/11/26 17:07:13 - dim_fecha.0 - Finished reading query, closing connection
+2026/11/26 17:07:13 - dim_fecha.0 - Procesamiento finalizado (I=5113, O=0, R=0, W=5113, U=0, E=0)
+2026/11/26 17:07:14 - dim_proyecto.0 - Finished reading query, closing connection
+2026/11/26 17:07:14 - dim_proyecto.0 - Procesamiento finalizado (I=59343, O=0, R=0, W=59343, U=0, E=0)
+2026/11/26 17:07:16 - CORDIS Horizon Europe organization.0 - Procesamiento finalizado (I=148156, O=0, R=0, W=148155, U=0, E=0)
+2026/11/26 17:07:17 - CORDIS H2020 organization.0 - Procesamiento finalizado (I=179047, O=0, R=0, W=179046, U=0, E=0)
+2026/11/26 17:07:17 - Solo organizaciones de Espana.0 - Procesamiento finalizado (I=0, O=0, R=327201, W=35083, U=0, E=0)
+2026/11/26 17:07:17 - NIF desde vatNumber.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/11/26 17:07:17 - Clave de organizacion.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/11/26 17:07:17 - Importes vacios = 0.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/11/26 17:07:17 - Coma decimal a punto.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/11/26 17:07:17 - Tipos.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35083, U=0, E=0)
+2026/11/26 17:07:22 - dim_organizacion.0 - linenr 500000
+2026/11/26 17:07:37 - dim_organizacion.0 - Finished reading query, closing connection
+2026/11/26 17:07:37 - dim_organizacion.0 - Procesamiento finalizado (I=779980, O=0, R=0, W=779980, U=0, E=0)
+2026/11/26 17:07:38 - Provincia desde NUTS3.0 - Procesamiento finalizado (I=0, O=0, R=35145, W=35083, U=0, E=0)
+2026/11/26 17:07:38 - Buscar proyecto.0 - Procesamiento finalizado (I=0, O=0, R=94426, W=35083, U=0, E=0)
+2026/11/26 17:07:39 - Buscar fecha de inicio.0 - Procesamiento finalizado (I=0, O=0, R=40196, W=35083, U=0, E=0)
+2026/11/26 17:07:39 - Buscar organizacion.0 - Procesamiento finalizado (I=0, O=0, R=815063, W=35083, U=0, E=0)
+2026/11/26 17:07:39 - Buscar territorio.0 - Procesamiento finalizado (I=0, O=0, R=35136, W=35083, U=0, E=0)
+2026/11/26 17:07:39 - Duplicados: sumar por proyecto, organizacion y rol.0 - Procesamiento finalizado (I=0, O=0, R=35083, W=35045, U=0, E=0)
+2026/11/26 17:07:39 - Tramo de contribucion (binning).0 - Procesamiento finalizado (I=0, O=0, R=35045, W=35045, U=0, E=0)
+2026/11/26 17:07:42 - Lote de carga.0 - Procesamiento finalizado (I=0, O=0, R=35045, W=35045, U=0, E=0)
+2026/11/26 17:07:49 - Fecha de extraccion CORDIS.0 - Procesamiento finalizado (I=0, O=0, R=35045, W=35045, U=0, E=0)
+2026/11/26 17:07:50 - Validar datos.0 - Procesamiento finalizado (I=0, O=0, R=35045, W=35045, U=0, E=0)
+2026/11/26 17:07:52 - hecho_participacion.0 - Procesamiento finalizado (I=0, O=35045, R=35045, W=35045, U=0, E=0)
+2026/11/26 17:07:52 - Pan - Finished!
+2026/11/26 17:07:52 - Pan - Start=2026/11/26 17:07:12.136, Stop=2026/11/26 17:07:52.350
+2026/11/26 17:07:52 - Pan - Processing ended after 40 seconds.
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION -  
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos CORDIS H2020 organization.0 han finalizado correctamente, se han procesado 179046 l?neas. ( 4476 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Solo organizaciones de Espana.0 han finalizado correctamente, se han procesado 327201 l?neas. ( 8180 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos CORDIS Horizon Europe organization.0 han finalizado correctamente, se han procesado 148155 l?neas. ( 3703 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos NIF desde vatNumber.0 han finalizado correctamente, se han procesado 35083 l?neas. ( 877 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Clave de organizacion.0 han finalizado correctamente, se han procesado 35083 l?neas. ( 877 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Importes vacios = 0.0 han finalizado correctamente, se han procesado 35083 l?neas. ( 877 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Coma decimal a punto.0 han finalizado correctamente, se han procesado 35083 l?neas. ( 877 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Tipos.0 han finalizado correctamente, se han procesado 35083 l?neas. ( 877 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Provincia desde NUTS3.0 han finalizado correctamente, se han procesado 35145 l?neas. ( 878 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Buscar proyecto.0 han finalizado correctamente, se han procesado 94426 l?neas. ( 2360 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Buscar fecha de inicio.0 han finalizado correctamente, se han procesado 40196 l?neas. ( 1004 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Buscar organizacion.0 han finalizado correctamente, se han procesado 815063 l?neas. ( 20376 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Buscar territorio.0 han finalizado correctamente, se han procesado 35136 l?neas. ( 878 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Duplicados: sumar por proyecto, organizacion y rol.0 han finalizado correctamente, se han procesado 35083 l?neas. ( 877 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Tramo de contribucion (binning).0 han finalizado correctamente, se han procesado 35045 l?neas. ( 876 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Lote de carga.0 han finalizado correctamente, se han procesado 35045 l?neas. ( 876 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Fecha de extraccion CORDIS.0 han finalizado correctamente, se han procesado 35045 l?neas. ( 876 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Validar datos.0 han finalizado correctamente, se han procesado 35045 l?neas. ( 876 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos hecho_participacion.0 han finalizado correctamente, se han procesado 35045 l?neas. ( 876 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos Rechazos (no validos).0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos NUTS3 a provincia (referencia).0 han finalizado correctamente, se han procesado 62 l?neas. ( 1 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos dim_proyecto.0 han finalizado correctamente, se han procesado 59343 l?neas. ( 1483 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos dim_fecha.0 han finalizado correctamente, se han procesado 5113 l?neas. ( 127 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos dim_organizacion.0 han finalizado correctamente, se han procesado 779980 l?neas. ( 19499 l?neas)
+2026/11/26 17:07:52 - ETL_INI_HECHO_PARTICIPACION - Los procesos dim_territorio.0 han finalizado correctamente, se han procesado 53 l?neas. ( 1 l?neas)

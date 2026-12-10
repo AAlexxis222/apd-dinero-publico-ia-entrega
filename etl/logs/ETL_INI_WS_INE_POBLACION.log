@@ -1,0 +1,30 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe
+
+C:\Pentaho\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe" --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.jar=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;/bin"  -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" -jar launcher\launcher.jar -lib ..\libswt\win64  -main org.pentaho.di.pan.Pan -initialDir "C:\Pentaho\data-integration"\ "-file:C:\Users\Alexis Angulo Polan\Desktop\Personal\INGENIERIA EN IA\Tercero de Carrera\1er Cuatri\Adquisicion y Preparacion de Datos\PROYECTO\etl\ETL_INI_WS_INE_POBLACION.ktr" -level:Basic 
+2026/11/26 17:20:08 - Pan - Logging is at level : Basic
+2026/11/26 17:20:08 - Pan - Start of run.
+2026/11/26 17:20:08 - ETL_INI_WS_INE_POBLACION - Iniciado despacho de la transformaci?n [ETL_INI_WS_INE_POBLACION]
+2026/11/26 17:20:08 - URL servicio INE.0 - Procesamiento finalizado (I=0, O=0, R=0, W=1, U=0, E=0)
+2026/11/26 17:20:09 - REST INE padron 2852.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/11/26 17:20:09 - HTTP 200.0 - Procesamiento finalizado (I=0, O=0, R=1, W=1, U=0, E=0)
+2026/11/26 17:20:09 - Leer JSON.0 - Procesamiento finalizado (I=159, O=0, R=1, W=159, U=0, E=0)
+2026/11/26 17:20:09 - Separar serie (splitting).0 - Procesamiento finalizado (I=0, O=0, R=159, W=159, U=0, E=0)
+2026/11/26 17:20:09 - Solo totales provinciales.0 - Procesamiento finalizado (I=0, O=0, R=159, W=53, U=0, E=0)
+2026/11/26 17:20:09 - Quitar total nacional.0 - Procesamiento finalizado (I=0, O=0, R=53, W=52, U=0, E=0)
+2026/11/26 17:20:09 - Campos y tipos.0 - Procesamiento finalizado (I=0, O=0, R=52, W=52, U=0, E=0)
+2026/11/26 17:20:09 - Cache poblacion INE.0 - Procesamiento finalizado (I=0, O=53, R=52, W=52, U=0, E=0)
+2026/11/26 17:20:09 - Pan - Finished!
+2026/11/26 17:20:09 - Pan - Start=2026/11/26 17:20:08.204, Stop=2026/11/26 17:20:09.410
+2026/11/26 17:20:09 - Pan - Processing ended after 1 seconds.
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION -  
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos URL servicio INE.0 han finalizado correctamente, se han procesado 1 l?neas. ( 1 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos REST INE padron 2852.0 han finalizado correctamente, se han procesado 1 l?neas. ( 1 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos HTTP 200.0 han finalizado correctamente, se han procesado 1 l?neas. ( 1 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos Leer JSON.0 han finalizado correctamente, se han procesado 159 l?neas. ( 159 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos Separar serie (splitting).0 han finalizado correctamente, se han procesado 159 l?neas. ( 159 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos Solo totales provinciales.0 han finalizado correctamente, se han procesado 159 l?neas. ( 159 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos Quitar total nacional.0 han finalizado correctamente, se han procesado 53 l?neas. ( 53 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos Campos y tipos.0 han finalizado correctamente, se han procesado 52 l?neas. ( 52 l?neas)
+2026/11/26 17:20:09 - ETL_INI_WS_INE_POBLACION - Los procesos Cache poblacion INE.0 han finalizado correctamente, se han procesado 52 l?neas. ( 52 l?neas)

@@ -1,0 +1,71 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe
+
+C:\Pentaho\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe" --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.jar=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;/bin"  -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" -jar launcher\launcher.jar -lib ..\libswt\win64  -main org.pentaho.di.pan.Pan -initialDir "C:\Pentaho\data-integration"\ "-file:C:\Users\Alexis Angulo Polan\Desktop\Personal\INGENIERIA EN IA\Tercero de Carrera\1er Cuatri\Adquisicion y Preparacion de Datos\PROYECTO\etl\ETL_INI_OUTLIERS_IQR.ktr" -level:Basic 
+2026/11/26 17:10:30 - Pan - Logging is at level : Basic
+2026/11/26 17:10:30 - Pan - Start of run.
+2026/11/26 17:10:30 - ETL_INI_OUTLIERS_IQR - Iniciado despacho de la transformaci?n [ETL_INI_OUTLIERS_IQR]
+2026/11/26 17:10:31 - aux_iqr_participacion.0 - Connected to database [apd_dw] (commit=1000)
+2026/11/26 17:10:31 - aux_iqr_concesion.0 - Connected to database [apd_dw] (commit=1000)
+2026/11/26 17:10:32 - Contribuciones de participaciones.0 - Finished reading query, closing connection
+2026/11/26 17:10:32 - Contribuciones de participaciones.0 - Procesamiento finalizado (I=29581, O=0, R=0, W=29581, U=0, E=0)
+2026/11/26 17:10:32 - Logaritmo (transformar) (participacion).0 - Procesamiento finalizado (I=0, O=0, R=29581, W=29581, U=0, E=0)
+2026/11/26 17:10:32 - Cuartiles por esquema de financiacion.0 - Procesamiento finalizado (I=0, O=0, R=29581, W=78, U=0, E=0)
+2026/11/26 17:10:32 - Rango intercuartilico (participacion).0 - Procesamiento finalizado (I=0, O=0, R=78, W=78, U=0, E=0)
+2026/11/26 17:10:32 - Grupos con 30 filas e IQR mayor que 0 (participacion).0 - Procesamiento finalizado (I=0, O=0, R=78, W=43, U=0, E=0)
+2026/11/26 17:10:32 - Limites Q1-1,5IQR y Q3+1,5IQR (participacion).0 - Procesamiento finalizado (I=0, O=0, R=43, W=43, U=0, E=0)
+2026/11/26 17:10:32 - aux_iqr_participacion.0 - Procesamiento finalizado (I=0, O=43, R=43, W=43, U=0, E=0)
+2026/11/26 17:10:39 - Importes de concesiones.0 - linenr 500000
+2026/11/26 17:10:39 - Logaritmo (transformar) (concesion).0 - Linenr 500000
+2026/11/26 17:10:39 - Cuartiles por convocatoria.0 - N?mero l?nea 500000
+2026/11/26 17:10:42 - Importes de concesiones.0 - linenr 1000000
+2026/11/26 17:10:42 - Logaritmo (transformar) (concesion).0 - Linenr 1000000
+2026/11/26 17:10:42 - Cuartiles por convocatoria.0 - N?mero l?nea 1000000
+2026/11/26 17:10:44 - Importes de concesiones.0 - linenr 1500000
+2026/11/26 17:10:44 - Logaritmo (transformar) (concesion).0 - Linenr 1500000
+2026/11/26 17:10:44 - Cuartiles por convocatoria.0 - N?mero l?nea 1500000
+2026/11/26 17:10:47 - Importes de concesiones.0 - linenr 2000000
+2026/11/26 17:10:47 - Logaritmo (transformar) (concesion).0 - Linenr 2000000
+2026/11/26 17:10:47 - Cuartiles por convocatoria.0 - N?mero l?nea 2000000
+2026/11/26 17:10:50 - Importes de concesiones.0 - linenr 2500000
+2026/11/26 17:10:50 - Logaritmo (transformar) (concesion).0 - Linenr 2500000
+2026/11/26 17:10:50 - Cuartiles por convocatoria.0 - N?mero l?nea 2500000
+2026/11/26 17:10:52 - Importes de concesiones.0 - linenr 3000000
+2026/11/26 17:10:52 - Logaritmo (transformar) (concesion).0 - Linenr 3000000
+2026/11/26 17:10:52 - Cuartiles por convocatoria.0 - N?mero l?nea 3000000
+2026/11/26 17:10:55 - Importes de concesiones.0 - linenr 3500000
+2026/11/26 17:10:55 - Logaritmo (transformar) (concesion).0 - Linenr 3500000
+2026/11/26 17:10:55 - Cuartiles por convocatoria.0 - N?mero l?nea 3500000
+2026/11/26 17:10:57 - Importes de concesiones.0 - linenr 4000000
+2026/11/26 17:10:57 - Logaritmo (transformar) (concesion).0 - Linenr 4000000
+2026/11/26 17:10:57 - Cuartiles por convocatoria.0 - N?mero l?nea 4000000
+2026/11/26 17:11:00 - Importes de concesiones.0 - linenr 4500000
+2026/11/26 17:11:00 - Logaritmo (transformar) (concesion).0 - Linenr 4500000
+2026/11/26 17:11:00 - Cuartiles por convocatoria.0 - N?mero l?nea 4500000
+2026/11/26 17:11:02 - Importes de concesiones.0 - Finished reading query, closing connection
+2026/11/26 17:11:02 - Importes de concesiones.0 - Procesamiento finalizado (I=4939676, O=0, R=0, W=4939676, U=0, E=0)
+2026/11/26 17:11:02 - Logaritmo (transformar) (concesion).0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=4939676, U=0, E=0)
+2026/11/26 17:11:02 - Cuartiles por convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=4939676, W=215882, U=0, E=0)
+2026/11/26 17:11:02 - Rango intercuartilico (concesion).0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/11/26 17:11:02 - Grupos con 30 filas e IQR mayor que 0 (concesion).0 - Procesamiento finalizado (I=0, O=0, R=215882, W=13356, U=0, E=0)
+2026/11/26 17:11:02 - Limites Q1-1,5IQR y Q3+1,5IQR (concesion).0 - Procesamiento finalizado (I=0, O=0, R=13356, W=13356, U=0, E=0)
+2026/11/26 17:11:02 - aux_iqr_concesion.0 - Procesamiento finalizado (I=0, O=13356, R=13356, W=13356, U=0, E=0)
+2026/11/26 17:11:02 - Pan - Finished!
+2026/11/26 17:11:02 - Pan - Start=2026/11/26 17:10:30.939, Stop=2026/11/26 17:11:02.791
+2026/11/26 17:11:02 - Pan - Processing ended after 31 seconds.
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR -  
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Importes de concesiones.0 han finalizado correctamente, se han procesado 4939676 l?neas. ( 159344 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Logaritmo (transformar) (concesion).0 han finalizado correctamente, se han procesado 4939676 l?neas. ( 159344 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Cuartiles por convocatoria.0 han finalizado correctamente, se han procesado 4939676 l?neas. ( 159344 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Rango intercuartilico (concesion).0 han finalizado correctamente, se han procesado 215882 l?neas. ( 6963 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Grupos con 30 filas e IQR mayor que 0 (concesion).0 han finalizado correctamente, se han procesado 215882 l?neas. ( 6963 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Limites Q1-1,5IQR y Q3+1,5IQR (concesion).0 han finalizado correctamente, se han procesado 13356 l?neas. ( 430 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos aux_iqr_concesion.0 han finalizado correctamente, se han procesado 13356 l?neas. ( 430 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Contribuciones de participaciones.0 han finalizado correctamente, se han procesado 29581 l?neas. ( 954 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Logaritmo (transformar) (participacion).0 han finalizado correctamente, se han procesado 29581 l?neas. ( 954 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Cuartiles por esquema de financiacion.0 han finalizado correctamente, se han procesado 29581 l?neas. ( 954 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Rango intercuartilico (participacion).0 han finalizado correctamente, se han procesado 78 l?neas. ( 2 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Grupos con 30 filas e IQR mayor que 0 (participacion).0 han finalizado correctamente, se han procesado 78 l?neas. ( 2 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos Limites Q1-1,5IQR y Q3+1,5IQR (participacion).0 han finalizado correctamente, se han procesado 43 l?neas. ( 1 l?neas)
+2026/11/26 17:11:02 - ETL_INI_OUTLIERS_IQR - Los procesos aux_iqr_participacion.0 han finalizado correctamente, se han procesado 43 l?neas. ( 1 l?neas)

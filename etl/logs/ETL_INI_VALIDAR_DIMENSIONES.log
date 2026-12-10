@@ -1,0 +1,59 @@
+DEBUG: Using JAVA_HOME
+DEBUG: _PENTAHO_JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\
+DEBUG: _PENTAHO_JAVA=C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe
+
+C:\Pentaho\data-integration>"C:\Program Files\Eclipse Adoptium\jdk-17.0.20.8-hotspot\\bin\java.exe" --add-opens java.base/java.net=ALL-UNNAMED --add-opens java.base/java.lang=ALL-UNNAMED --add-opens java.base/sun.net.www.protocol.jar=ALL-UNNAMED  "-Xms1024m" "-Xmx2048m" "-Djava.library.path=libswt\win64;/bin"  -Djava.locale.providers=COMPAT,SPI "-DKETTLE_HOME=" "-DKETTLE_REPOSITORY=" "-DKETTLE_USER=" "-DKETTLE_PASSWORD=" "-DKETTLE_PLUGIN_PACKAGES=" "-DKETTLE_LOG_SIZE_LIMIT=" "-DKETTLE_JNDI_ROOT=" -jar launcher\launcher.jar -lib ..\libswt\win64  -main org.pentaho.di.pan.Pan -initialDir "C:\Pentaho\data-integration"\ "-file:C:\Users\Alexis Angulo Polan\Desktop\Personal\INGENIERIA EN IA\Tercero de Carrera\1er Cuatri\Adquisicion y Preparacion de Datos\PROYECTO\etl\ETL_INI_VALIDAR_DIMENSIONES.ktr" -level:Basic 
+2026/11/26 17:11:51 - Pan - Logging is at level : Basic
+2026/11/26 17:11:51 - Pan - Start of run.
+2026/11/26 17:11:51 - ETL_INI_VALIDAR_DIMENSIONES - Iniciado despacho de la transformaci?n [ETL_INI_VALIDAR_DIMENSIONES]
+2026/11/26 17:11:52 - Provincias (referencia).0 - Finished reading query, closing connection
+2026/11/26 17:11:52 - dim_territorio.0 - Finished reading query, closing connection
+2026/11/26 17:11:52 - dim_territorio.0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/11/26 17:11:52 - Provincias (referencia).0 - Procesamiento finalizado (I=53, O=0, R=0, W=53, U=0, E=0)
+2026/11/26 17:11:52 - Validar dim_territorio.0 - Procesamiento finalizado (I=0, O=0, R=53, W=53, U=0, E=0)
+2026/11/26 17:11:52 - dim_territorio valida.0 - Procesamiento finalizado (I=0, O=0, R=53, W=53, U=0, E=0)
+2026/11/26 17:11:52 - dim_organo.0 - Finished reading query, closing connection
+2026/11/26 17:11:52 - dim_organo.0 - Procesamiento finalizado (I=2576, O=0, R=0, W=2576, U=0, E=0)
+2026/11/26 17:11:52 - Validar dim_organo.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/11/26 17:11:52 - dim_organo valida.0 - Procesamiento finalizado (I=0, O=0, R=2576, W=2576, U=0, E=0)
+2026/11/26 17:11:52 - dim_proyecto.0 - Finished reading query, closing connection
+2026/11/26 17:11:52 - dim_proyecto.0 - Procesamiento finalizado (I=59343, O=0, R=0, W=59343, U=0, E=0)
+2026/11/26 17:11:52 - Validar dim_proyecto.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/11/26 17:11:52 - dim_proyecto valida.0 - Procesamiento finalizado (I=0, O=0, R=59343, W=59343, U=0, E=0)
+2026/11/26 17:11:53 - dim_convocatoria.0 - Finished reading query, closing connection
+2026/11/26 17:11:53 - dim_convocatoria.0 - Procesamiento finalizado (I=215882, O=0, R=0, W=215882, U=0, E=0)
+2026/11/26 17:11:53 - Validar dim_convocatoria.0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/11/26 17:11:53 - dim_convocatoria valida.0 - Procesamiento finalizado (I=0, O=0, R=215882, W=215882, U=0, E=0)
+2026/11/26 17:11:53 - dim_organizacion.0 - linenr 500000
+2026/11/26 17:11:53 - Validar dim_organizacion.0 - Linenr 500000
+2026/11/26 17:11:53 - dim_organizacion valida.0 - N?mero l?nea 500000
+2026/11/26 17:11:54 - dim_organizacion.0 - Finished reading query, closing connection
+2026/11/26 17:11:54 - dim_organizacion.0 - Procesamiento finalizado (I=779980, O=0, R=0, W=779980, U=0, E=0)
+2026/11/26 17:11:54 - Validar dim_organizacion.0 - Procesamiento finalizado (I=0, O=0, R=780033, W=779762, U=0, E=218)
+2026/11/26 17:11:54 - dim_organizacion valida.0 - Procesamiento finalizado (I=0, O=0, R=779762, W=779762, U=0, E=0)
+2026/11/26 17:11:54 - Rechazos dim_organizacion.0 - Procesamiento finalizado (I=0, O=219, R=218, W=218, U=0, E=0)
+2026/11/26 17:11:54 - Pan - Finished!
+2026/11/26 17:11:54 - Pan - Start=2026/11/26 17:11:51.812, Stop=2026/11/26 17:11:54.754
+2026/11/26 17:11:54 - Pan - Processing ended after 2 seconds.
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES -  
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_territorio.0 han finalizado correctamente, se han procesado 53 l?neas. ( 26 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Validar dim_territorio.0 han finalizado correctamente, se han procesado 53 l?neas. ( 26 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_territorio valida.0 han finalizado correctamente, se han procesado 53 l?neas. ( 26 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Rechazos dim_territorio.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_organizacion.0 han finalizado correctamente, se han procesado 779980 l?neas. ( 389990 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Validar dim_organizacion.0 han finalizado correctamente, se han procesado 780033 l?neas. ( 390016 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_organizacion valida.0 han finalizado correctamente, se han procesado 779762 l?neas. ( 389881 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Rechazos dim_organizacion.0 han finalizado correctamente, se han procesado 218 l?neas. ( 109 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_proyecto.0 han finalizado correctamente, se han procesado 59343 l?neas. ( 29671 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Validar dim_proyecto.0 han finalizado correctamente, se han procesado 59343 l?neas. ( 29671 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_proyecto valida.0 han finalizado correctamente, se han procesado 59343 l?neas. ( 29671 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Rechazos dim_proyecto.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_convocatoria.0 han finalizado correctamente, se han procesado 215882 l?neas. ( 107941 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Validar dim_convocatoria.0 han finalizado correctamente, se han procesado 215882 l?neas. ( 107941 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_convocatoria valida.0 han finalizado correctamente, se han procesado 215882 l?neas. ( 107941 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Rechazos dim_convocatoria.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_organo.0 han finalizado correctamente, se han procesado 2576 l?neas. ( 1288 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Validar dim_organo.0 han finalizado correctamente, se han procesado 2576 l?neas. ( 1288 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos dim_organo valida.0 han finalizado correctamente, se han procesado 2576 l?neas. ( 1288 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Rechazos dim_organo.0 han finalizado correctamente, se han procesado 0 l?neas. ( 0 l?neas)
+2026/11/26 17:11:54 - ETL_INI_VALIDAR_DIMENSIONES - Los procesos Provincias (referencia).0 han finalizado correctamente, se han procesado 53 l?neas. ( 26 l?neas)
