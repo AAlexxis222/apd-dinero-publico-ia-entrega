@@ -1,0 +1,14 @@
+# Credentials (each member writes their own; instalar.ps1 creates it)
+.env
+
+# Raw data: too big for git, published as release assets (see README)
+datos/*
+!datos/INVENTARIO.md
+
+# Generated locally
+.venv/
+__pycache__/
+etl/logs/*.csv
+
+# Theory slides of the subject: download them from UACloud, they are not ours to publish
+docs/teoria/pdf/

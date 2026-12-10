@@ -1,0 +1,11 @@
+pymysql>=1.1
+matplotlib>=3.8
+pandas>=2.2
+SQLAlchemy>=2.0
+requests>=2.31
+plotly>=6.0
+kaleido>=1.0
+rdflib>=7.0
+PyShEx>=0.8
+jupyterlab>=4.0
+ipykernel>=6.0
