@@ -1,0 +1,17 @@
+clave,nombre,dimension,antes,base_antes,despues,base_despues,paso,tema,bloque,pct_antes,pct_despues
+U1,Filas duplicadas (BDNS + CORDIS),Unicidad,48,4974746,0,4974698,Unique rows (BDNS) y Memory group by (CORDIS),T6p2 p.12-17; T6p4 p.22,correccion,0.0009648733824802312,0.0
+U2,NIF con varias grafías del nombre,Unicidad,230901,778315,0,779972,Group by (un nombre por NIF) + UNIQUE(clave_org),T6p2 p.12-17,correccion,29.666780159703976,0.0
+C1,Concesiones sin nivel3 del órgano,Completitud,15024,4939686,0,4939676,Formula (nivel3 vacío = nivel2),T6p2 p.10,correccion,0.30414888719647365,0.0
+C2,Proyectos sin fecha de inicio,Completitud,12,59343,0,59343,Formula (inicio vacío = fecha de firma),T6p2 p.10,correccion,0.020221424599363026,0.0
+C3,Concesiones sin provincia,Completitud,4939686,4939686,116324,4939676,Stream lookup con ref_cif_provincia.csv (+ fila 99),T6p4 p.24-29; T6p3 p.25-26,correccion,100.0,2.354891292465336
+C4,Participaciones sin identificador fiscal,Completitud,564,35083,0,35022,"Merge join (NIF, o PIC si falta)",T6p4 p.22,correccion,1.6076162243821794,0.0
+V1,Instrumento con espacio sobrante,Validez / formato,4728238,4939686,0,4939676,String operations (trim),T6p2 p.18,correccion,95.71940402689563,0.0
+V2,Nombre con saltos o espacios dobles,Validez / formato,119129,4939686,0,4939676,Replace in string (\s+),T6p2 p.18,correccion,2.411671511104147,0.0
+V3,Importe de proyecto con coma decimal,Validez / formato,29667,59343,0,59343,Replace in string (coma decimal a punto),T6p2 p.7-9,correccion,49.99241696577524,0.0
+P1,Participaciones con NIF de persona física,Dominio / privacidad,23,35083,0,35022,Filter rows (NIF personal fuera),T6p2 p.18; aviso legal BDNS,correccion,0.0655588176609754,0.0
+E1,Provincias sin coordenadas,Exactitud (referencia externa),52,52,0,52,REST client (SPARQL) + Update dim_territorio,T6p4 p.24; T8 p.19-24,correccion,100.0,0.0
+K1,Claves huérfanas (integridad referencial),Integridad referencial,0,327201,0,4974698,Database lookup + Data validator + FOREIGN KEY,T6p4 p.22; p.30-32,control,0.0,0.0
+K2,Importes nulos o <= 0,Validez (rango),0,4939686,0,4939676,Data validator (importe > 0) + CHECK,T6p4 p.22,control,0.0,0.0
+K3,Fechas de concesión mal formadas o fuera de 2014-2027,Validez (formato),0,4939686,0,4939676,Database lookup en dim_fecha,T6p4 p.23,control,0.0,0.0
+K4,Proyectos que acaban antes de empezar,Consistencia,0,59343,0,59343,Data validator (DATEDIFF >= 0),T6p4 p.22,control,0.0,0.0
+V4,"NIF sin dígito de control válido, sin detectar",Validez (identificador),3620,778315,0,778315,Modified JavaScript (nif_valido),T6p4 p.23,marcado,0.4651073151615991,0.0
