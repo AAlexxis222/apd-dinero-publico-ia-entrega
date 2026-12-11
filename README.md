@@ -116,7 +116,7 @@ Qué hace `instalar.ps1` (se puede relanzar: cada paso se salta si ya está hech
 
 **Lo único que no instala es MySQL Server**: si no lo tienes, instala MySQL 8.4 con el [MySQL Installer](https://dev.mysql.com/downloads/installer/) (usuario `root`, puerto 3306) y relanza.
 
-## Estado (09/12/2026)
+## Estado (11/12/2026)
 
 | Apartado | Peso | Estado | Dónde |
 |---|---|---|---|
@@ -126,10 +126,9 @@ Qué hace `instalar.ps1` (se puede relanzar: cada paso se salta si ya está hech
 | 4. ETL con Pentaho | 20% | ✅ Reforzado el 26/11: coordenadas de Wikidata, outliers IQR, validación de dimensiones y participaciones, exclusión de personas físicas de CORDIS | [`docs/apartado4_etl_pentaho.md`](docs/apartado4_etl_pentaho.md), [`etl/`](etl/) |
 | 5. Tripletas schema.org | 15% | ✅ Hecho: IA de la Comunitat Valenciana, ShEx, SPARQL, Wikidata | [`docs/apartado5_tripletas.md`](docs/apartado5_tripletas.md), [`tripletas/`](tripletas/) |
 | 6. Visualizaciones | 10% | ✅ Hecho: mapa por provincia y evolución temporal | [`docs/apartado6_visualizaciones.md`](docs/apartado6_visualizaciones.md), [`docs/figuras/`](docs/figuras/) |
-| 7. Memoria | 5% | Se entrega por UACloud | , |
+| 7. Memoria | 5% | ✅ Entregada por UACloud | [`memoria.pdf`](memoria.pdf) |
 | 8. Repositorio GitHub | 5% | ✅ Este repositorio; datos en el release `datos-2026-11-26` | este repo |
-
-Entrega por UACloud y exposición: **viernes 11/12/2026 a las 9:00** (exposición de 30 min como máximo, sin contar preguntas).
+Entregado por UACloud y expuesto el **viernes 11/12/2026**.
 
 ## ¿Qué se podría predecir con estos datos?
 
@@ -148,6 +147,7 @@ No entrenamos modelos: el proyecto deja los datos **preparados para la IA** (Tem
 
 ```
 ├── instalar.ps1                 instalador
+├── memoria.pdf                  memoria de la práctica
 ├── propuesta_BDNS_CORDIS.md     apartado 1 y base de los demás
 ├── docs/
 │   ├── apartado2..6_*.md             documentación de cada apartado, para la memoria
